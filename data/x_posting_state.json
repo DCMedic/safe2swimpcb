@@ -92,10 +92,9 @@
     "Pensacola Beach": "Single Red"
   },
   "last_link_post_at": "2026-11-27T16:47:41.973376-06:00",
-  "last_posted_at": "2026-11-27T16:47:41.973376-06:00",
-  "lifetime_estimated_spend_usd": 4.405,
+  "last_posted_at": "2026-11-30T09:34:04.204321-06:00",
+  "lifetime_estimated_spend_usd": 4.42,
   "recent_fingerprints": [
-    "ab26f5e71ea4c253",
     "cb420dd102b4751b",
     "97f1b1594450624b",
     "add5d742679ef00e",
@@ -154,9 +153,10 @@
     "9ee6e480fce7d5eb",
     "113efa4cd0955050",
     "06d0b68eda3321af",
-    "b94b0ce8e3f673c2"
+    "b94b0ce8e3f673c2",
+    "8fac3c5619ce93ad"
   ],
-  "sequence": 120,
+  "sequence": 121,
   "usage": {
     "2026-08": {
       "days": {
@@ -259,10 +259,11 @@
         "2026-11-22": 2,
         "2026-11-23": 1,
         "2026-11-26": 1,
-        "2026-11-27": 3
+        "2026-11-27": 3,
+        "2026-11-30": 1
       },
-      "estimated_spend_usd": 0.87,
-      "posts": 21,
+      "estimated_spend_usd": 0.885,
+      "posts": 22,
       "url_posts": 3
     }
   },
