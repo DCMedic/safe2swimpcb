@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-11-30T02:54:48.419320+00:00",
+  "checked_at": "2026-11-30T14:18:36.154692+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Siesta Beach",
@@ -388,7 +388,7 @@
       "beach_location": "Sarasota, FL",
       "beach_latitude": 27.264289,
       "beach_longitude": -82.551447,
-      "age_hours": 11.737,
+      "age_hours": 23.134,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -738,7 +738,7 @@
       "beach_location": "Sarasota, FL",
       "beach_latitude": 27.264289,
       "beach_longitude": -82.551447,
-      "age_hours": 30.785,
+      "age_hours": 42.181,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1139,7 +1139,7 @@
       "beach_location": "Sarasota, FL",
       "beach_latitude": 27.218478,
       "beach_longitude": -82.517231,
-      "age_hours": 31.578,
+      "age_hours": 42.975,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1574,7 +1574,7 @@
       "beach_location": "Sarasota, FL",
       "beach_latitude": 27.264289,
       "beach_longitude": -82.551447,
-      "age_hours": 54.446,
+      "age_hours": 65.843,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1958,7 +1958,7 @@
       "beach_location": "Sarasota, FL",
       "beach_latitude": 27.218478,
       "beach_longitude": -82.517231,
-      "age_hours": 104.157,
+      "age_hours": 115.553,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2393,7 +2393,7 @@
       "beach_location": "Sarasota, FL",
       "beach_latitude": 27.218478,
       "beach_longitude": -82.517231,
-      "age_hours": 251.911,
+      "age_hours": 263.307,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -2752,7 +2752,7 @@
     "beach_location": "Sarasota, FL",
     "beach_latitude": 27.264289,
     "beach_longitude": -82.551447,
-    "age_hours": 11.737,
+    "age_hours": 23.134,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
