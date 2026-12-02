@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-01T06:03:01.743953+00:00",
+  "checked_at": "2026-12-02T11:58:14.222792+00:00",
   "freshness_hours": 24,
   "aliases": [
     "St. George Island",
@@ -359,8 +359,8 @@
       "beach_location": "St. George Island, FL",
       "beach_latitude": 29.662236,
       "beach_longitude": -84.861462,
-      "age_hours": 16.765,
-      "fresh": true,
+      "age_hours": 46.685,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -695,7 +695,7 @@
       "beach_location": "St. George Island, FL",
       "beach_latitude": 29.662236,
       "beach_longitude": -84.861462,
-      "age_hours": 137.007,
+      "age_hours": 166.928,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1031,18 +1031,16 @@
       "beach_location": "St. George Island, FL",
       "beach_latitude": 29.662236,
       "beach_longitude": -84.861462,
-      "age_hours": 230.506,
+      "age_hours": 260.426,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
   ],
-  "fresh_observation_count": 1,
-  "flag": "Red",
+  "fresh_observation_count": 0,
+  "flag": null,
   "purple": false,
   "flag_conflict": false,
-  "fresh_distinct_flags": [
-    "Red"
-  ],
+  "fresh_distinct_flags": [],
   "newest_report_at": "2026-11-30T13:17:08+00:00",
   "newest_flag_report": {
     "report_id": "78066",
@@ -1376,20 +1374,20 @@
     "beach_location": "St. George Island, FL",
     "beach_latitude": 29.662236,
     "beach_longitude": -84.861462,
-    "age_hours": 16.765,
-    "fresh": true,
+    "age_hours": 46.685,
+    "fresh": false,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
-    "state": "agree",
-    "knowthegulf_flag": "Red",
+    "state": "no_fresh_visitbeaches_flag",
+    "knowthegulf_flag": "Yellow",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-11-30T22:50:12.189851-06:00",
-    "visitbeaches_flag": "Red",
+    "knowthegulf_last_verified_at": "2026-12-02T05:49:02.947993-06:00",
+    "visitbeaches_flag": null,
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-11-30T13:17:08+00:00",
-    "visitbeaches_fresh_observation_count": 1,
+    "visitbeaches_fresh_observation_count": 0,
     "visitbeaches_flag_conflict": false
   },
   "shadow_mode": true,

@@ -1,21 +1,21 @@
 {
-  "flag": "Yellow",
+  "flag": "Red",
   "purple": false,
-  "label": "Yellow",
-  "severity": 2,
-  "provenance_tier": "primary_official_terminology",
+  "label": "Red",
+  "severity": 3,
+  "provenance_tier": "primary_visitbeaches_ambassador_gap_fill",
   "cached": false,
-  "last_verified_at": "2026-12-01T20:06:13.454735-06:00",
+  "last_verified_at": "2026-12-01T14:38:29+00:00",
   "last_checked_at": "2026-12-01T20:06:13.454735-06:00",
   "status_changed_at": "2026-12-01T14:47:25.770789-06:00",
-  "source_name": "Visit Panama City Beach / Beach & Surf Patrol",
-  "source_url": "https://www.visitpanamacitybeach.com/stay-pcb-current/",
+  "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
+  "source_url": "https://visitbeaches.org/map",
   "source_check_status": "verified",
   "method": "Direct official current-condition terminology normalized under Florida Beach Warning Flag definitions",
-  "stale_after_hours": 2,
+  "stale_after_hours": 24.0,
   "stale_reason": null,
   "note": "last_verified_at is the most recent successful Know the Gulf poll. status_changed_at is when Know the Gulf first observed the current flag status. Polling time is not guaranteed to equal the exact official issuance time.",
-  "primary_flag": "Yellow",
+  "primary_flag": "Red",
   "flag_schema": "Florida Beach Warning Flag terminology v1",
   "flag_terms_note": "Official current wording is normalized as: Water Closed to Public=Double Red; High Hazard or High Surf and/or Currents=Red; Medium/Moderate Hazard or Moderate Surf and/or Currents=Yellow; Low Hazard or Calm Conditions, Exercise Caution=Green; Dangerous Marine Life=Purple. Purple is an independent overlay. Forecast rip-current risk is not converted into a flag. Generic current-text evidence is bounded before legend, warning, rules, FAQ, and safety-education sections.",
   "terminology_verified_url": "https://www.visitpanamacitybeach.com/stay-pcb-current/",
@@ -26,12 +26,12 @@
     "source_url": "https://visitbeaches.org/map",
     "source_data_url": "https://api.visitbeaches.org/graphql",
     "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-    "state": "primary_only",
-    "reason": "No fresh explicit VisitBeaches Ambassador flag is available",
-    "flag": null,
+    "state": "visitbeaches_newer_than_stale_primary",
+    "reason": "Primary observation is stale and a fresh consistent VisitBeaches Ambassador flag is available",
+    "flag": "Red",
     "purple": false,
-    "report_at": "2026-11-23T12:22:18+00:00",
-    "fresh_observation_count": 0,
+    "report_at": "2026-12-01T14:38:29+00:00",
+    "fresh_observation_count": 1,
     "matched_beaches": [
       {
         "id": "73",
@@ -40,9 +40,14 @@
       }
     ],
     "flag_conflict": false,
-    "fresh_distinct_flags": [],
-    "checked_at": "2026-12-01T06:02:51.355127+00:00",
-    "publication_action": "corroboration_only"
+    "fresh_distinct_flags": [
+      "Red"
+    ],
+    "checked_at": "2026-12-02T11:58:05.206980+00:00",
+    "publication_action": "filled_missing_or_stale_primary"
   },
-  "multi_source_confidence": "primary_only"
+  "multi_source_confidence": "visitbeaches_gap_filled",
+  "status": "explicit_flag_verified",
+  "source_data_url": "https://api.visitbeaches.org/graphql",
+  "explicit_flag_evidence": "Fresh consistent VisitBeaches Beach Ambassador report(s): Red"
 }
