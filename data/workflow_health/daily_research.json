@@ -1,9 +1,9 @@
 {
-  "event_name": "schedule",
-  "head_sha": "3cc3858b047e733826c6c46b7328f201f0f5d11e",
-  "last_success_at": "2026-12-01T00:09:06.641421+00:00",
+  "event_name": "workflow_dispatch",
+  "head_sha": "9f40168d622f78c9110026e5366026f03a8d3136",
+  "last_success_at": "2026-12-02T02:08:48.241279+00:00",
   "run_attempt": "1",
-  "run_id": "46542685466",
+  "run_id": "46792420875",
   "status": "success",
   "version": 1,
   "workflow": "Refresh Know the Gulf research dataset"
