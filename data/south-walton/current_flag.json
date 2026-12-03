@@ -4,8 +4,8 @@
   "label": "Double Red",
   "severity": 4,
   "provenance_tier": "primary_official_current_visual",
-  "last_verified_at": "2026-12-03T07:36:41.411333-06:00",
-  "last_checked_at": "2026-12-03T07:36:41.411333-06:00",
+  "last_verified_at": "2026-12-03T09:53:08.934506-06:00",
+  "last_checked_at": "2026-12-03T09:53:08.934506-06:00",
   "source_check_status": "verified",
   "official_updated_text": null,
   "official_updated_at": null,
@@ -22,7 +22,7 @@
   "nws_reported_flag": "Yellow",
   "nws_issued_text": "2026-12-02T16:13:00+00:00",
   "nws_issued_at": "2026-12-02T11:13:00-05:00",
-  "nws_age_hours": 21.39,
+  "nws_age_hours": 23.67,
   "nws_source_url": "https://api.weather.gov/products/6ee3c89d-4c63-4164-8807-32977a9d273c",
   "corroborating_flag": null,
   "corroborates_primary": null,
@@ -56,7 +56,7 @@
     }
   ],
   "terminology_evidence": "bounded-current-conditions-visual",
-  "terminology_verified_at": "2026-12-03T07:36:41.411333-06:00",
+  "terminology_verified_at": "2026-12-03T09:53:08.934506-06:00",
   "terminology_verified_url": "https://www.visitsouthwalton.com/beach-safety/",
   "visitbeaches_evidence": {
     "source": "Mote Marine Laboratory Beach Conditions Reporting System / VisitBeaches",
