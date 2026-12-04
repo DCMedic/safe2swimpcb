@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-04T09:16:01.112602+00:00",
+  "checked_at": "2026-12-04T21:35:58.291345+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Panama City Beach",
@@ -373,7 +373,7 @@
       "beach_location": "Panama City Beach, FL",
       "beach_latitude": 30.227076,
       "beach_longitude": -85.900616,
-      "age_hours": 66.626,
+      "age_hours": 78.958,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -723,7 +723,7 @@
       "beach_location": "Panama City Beach, FL",
       "beach_latitude": 30.227076,
       "beach_longitude": -85.900616,
-      "age_hours": 260.895,
+      "age_hours": 273.228,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1073,7 +1073,7 @@
       "beach_location": "Panama City Beach, FL",
       "beach_latitude": 30.227076,
       "beach_longitude": -85.900616,
-      "age_hours": 377.461,
+      "age_hours": 389.794,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -1430,16 +1430,16 @@
     "beach_location": "Panama City Beach, FL",
     "beach_latitude": 30.227076,
     "beach_longitude": -85.900616,
-    "age_hours": 66.626,
+    "age_hours": 78.958,
     "fresh": false,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
     "state": "no_fresh_visitbeaches_flag",
-    "knowthegulf_flag": "Yellow",
+    "knowthegulf_flag": "Red",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-03T19:25:30.083472-06:00",
+    "knowthegulf_last_verified_at": "2026-12-04T14:40:16.205407-06:00",
     "visitbeaches_flag": null,
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-01T14:38:29+00:00",
