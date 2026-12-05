@@ -12,7 +12,7 @@
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
   "last_verified_at": "2026-12-04T21:17:31+00:00",
-  "last_checked_at": "2026-12-05T10:38:08.396510+00:00",
+  "last_checked_at": "2026-12-05T10:55:07.669346+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -379,7 +379,7 @@
       "beach_location": "Marco Island, FL",
       "beach_latitude": 25.911738,
       "beach_longitude": -81.72877,
-      "age_hours": 13.343,
+      "age_hours": 13.626,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -715,7 +715,7 @@
       "beach_location": "Marco Island, FL",
       "beach_latitude": 25.911738,
       "beach_longitude": -81.72877,
-      "age_hours": 37.625,
+      "age_hours": 37.908,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1153,7 +1153,7 @@
       "beach_location": "Marco Island, FL",
       "beach_latitude": 25.911738,
       "beach_longitude": -81.72877,
-      "age_hours": 116.022,
+      "age_hours": 116.305,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
