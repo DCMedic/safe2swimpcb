@@ -14,8 +14,8 @@
   "severity": 1,
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
-  "last_verified_at": "2026-12-05T15:53:36+00:00",
-  "last_checked_at": "2026-12-05T19:23:49.509436+00:00",
+  "last_verified_at": "2026-12-05T19:42:19+00:00",
+  "last_checked_at": "2026-12-05T21:18:48.185308+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -79,8 +79,8 @@
   ],
   "visitbeaches_observations": [
     {
-      "report_id": "78278",
-      "created_at": "2026-12-05T15:53:36+00:00",
+      "report_id": "78286",
+      "created_at": "2026-12-05T19:42:19+00:00",
       "latitude": 27.099903,
       "longitude": -82.460239,
       "ambassador": {
@@ -93,12 +93,12 @@
         "wind": [
           {
             "parameter": "Wind Direction",
-            "value": "SE",
+            "value": "SW",
             "unit": ""
           },
           {
             "parameter": "Wind Speed",
-            "value": "6.91",
+            "value": "5.75",
             "unit": "Mph"
           }
         ],
@@ -115,7 +115,7 @@
           },
           {
             "parameter": "Surf Type",
-            "value": "Calm",
+            "value": "Wind Chop",
             "unit": null
           },
           {
@@ -131,7 +131,7 @@
         },
         "respiratory_irritation": "None",
         "dead_fish": "None",
-        "crowd": "Few"
+        "crowd": "Many"
       },
       "parameters": [
         {
@@ -188,7 +188,7 @@
           "unit": "",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "SE",
+          "value": "SW",
           "selected_values": []
         },
         {
@@ -198,7 +198,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "6.91",
+          "value": "5.75",
           "selected_values": []
         },
         {
@@ -208,7 +208,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "81.39",
+          "value": "81.91",
           "selected_values": []
         },
         {
@@ -218,7 +218,7 @@
           "unit": null,
           "category": "Weather",
           "category_slug": "weather",
-          "value": "Clear",
+          "value": "Clouds",
           "selected_values": []
         },
         {
@@ -265,10 +265,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "9",
-              "name": "Calm",
-              "value": "calm",
-              "description": null
+              "id": "10",
+              "name": "Wind Chop",
+              "value": "wind-chop",
+              "description": "Bumpy ocean and wave conditions due to moderate to strong winds or currents"
             }
           ]
         },
@@ -411,10 +411,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "59",
-              "name": "Few",
-              "value": "few",
-              "description": "Beachgoers are easily spaced 6 ft or more apart."
+              "id": "60",
+              "name": "Many",
+              "value": "many",
+              "description": "Continous crowds along the shore."
             }
           ]
         }
@@ -424,13 +424,13 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 3.503,
+      "age_hours": 1.607,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
     {
-      "report_id": "78277",
-      "created_at": "2026-12-05T15:28:42+00:00",
+      "report_id": "78285",
+      "created_at": "2026-12-05T19:30:22+00:00",
       "latitude": 27.1136,
       "longitude": -82.469,
       "ambassador": {
@@ -443,12 +443,12 @@
         "wind": [
           {
             "parameter": "Wind Direction",
-            "value": "N",
+            "value": "SW",
             "unit": ""
           },
           {
             "parameter": "Wind Speed",
-            "value": "4.61",
+            "value": "5.75",
             "unit": "Mph"
           }
         ],
@@ -474,7 +474,7 @@
             "unit": null
           }
         ],
-        "water_color": "Clear",
+        "water_color": "Moderate",
         "water_temperature": {
           "value": "70",
           "unit": "\u00b0F"
@@ -538,7 +538,7 @@
           "unit": "",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "N",
+          "value": "SW",
           "selected_values": []
         },
         {
@@ -548,7 +548,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "4.61",
+          "value": "5.75",
           "selected_values": []
         },
         {
@@ -558,7 +558,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "80.15",
+          "value": "82.92",
           "selected_values": []
         },
         {
@@ -568,7 +568,7 @@
           "unit": null,
           "category": "Weather",
           "category_slug": "weather",
-          "value": "Clear",
+          "value": "Clouds",
           "selected_values": []
         },
         {
@@ -649,10 +649,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "20",
-              "name": "Clear",
-              "value": "clear",
-              "description": "Able to see the bottom in shallow water."
+              "id": "21",
+              "name": "Moderate",
+              "value": "moderate",
+              "description": "A light tint."
             }
           ]
         },
@@ -808,13 +808,13 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 3.918,
+      "age_hours": 1.806,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
     {
-      "report_id": "78276",
-      "created_at": "2026-12-05T15:28:12+00:00",
+      "report_id": "78284",
+      "created_at": "2026-12-05T19:29:24+00:00",
       "latitude": 27.124129,
       "longitude": -82.47093,
       "ambassador": {
@@ -827,12 +827,12 @@
         "wind": [
           {
             "parameter": "Wind Direction",
-            "value": "N",
+            "value": "SW",
             "unit": ""
           },
           {
             "parameter": "Wind Speed",
-            "value": "4.61",
+            "value": "5.75",
             "unit": "Mph"
           }
         ],
@@ -858,7 +858,7 @@
             "unit": null
           }
         ],
-        "water_color": "Clear",
+        "water_color": "Moderate",
         "water_temperature": {
           "value": "70",
           "unit": "\u00b0F"
@@ -922,7 +922,7 @@
           "unit": "",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "N",
+          "value": "SW",
           "selected_values": []
         },
         {
@@ -932,7 +932,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "4.61",
+          "value": "5.75",
           "selected_values": []
         },
         {
@@ -942,7 +942,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "80.24",
+          "value": "82.96",
           "selected_values": []
         },
         {
@@ -952,7 +952,7 @@
           "unit": null,
           "category": "Weather",
           "category_slug": "weather",
-          "value": "Clear",
+          "value": "Clouds",
           "selected_values": []
         },
         {
@@ -1033,10 +1033,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "20",
-              "name": "Clear",
-              "value": "clear",
-              "description": "Able to see the bottom in shallow water."
+              "id": "21",
+              "name": "Moderate",
+              "value": "moderate",
+              "description": "A light tint."
             }
           ]
         },
@@ -1192,7 +1192,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 3.926,
+      "age_hours": 1.823,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1542,7 +1542,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 21.744,
+      "age_hours": 23.66,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1926,7 +1926,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 27.702,
+      "age_hours": 29.618,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2310,7 +2310,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 27.71,
+      "age_hours": 29.626,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2711,7 +2711,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 47.179,
+      "age_hours": 49.095,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3095,7 +3095,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 48.671,
+      "age_hours": 50.587,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3479,7 +3479,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 48.679,
+      "age_hours": 50.595,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
