@@ -1,17 +1,17 @@
 {
-  "primary_flag_days": 2317,
-  "nws_explicit_bay_flag_days": 2281,
-  "overlap_days": 2281,
+  "primary_flag_days": 2324,
+  "nws_explicit_bay_flag_days": 2288,
+  "overlap_days": 2288,
   "candidate_additional_days_not_in_primary": 0,
   "candidate_days_before_primary_archive": 0,
   "earliest_primary_date": "2017-08-30",
   "earliest_nws_flag_date": "2017-08-30",
-  "latest_nws_flag_date": "2026-11-30",
+  "latest_nws_flag_date": "2026-12-07",
   "latest_flag_agreement_pct": 99.3,
-  "peak_flag_agreement_pct": 99.25,
+  "peak_flag_agreement_pct": 99.26,
   "any_flag_agreement_pct": 99.65,
   "latest_mismatch_days": 16,
   "peak_mismatch_days": 17,
   "method": "Primary ALERTBAY/PCBFLAGS observations are compared with explicit Bay flag reports recovered from NWS Tallahassee SRFTAE products. Latest and peak status are compared per calendar date; no recovered records are merged by this audit.",
-  "updated_at_utc": "2026-11-30T22:54:14.379664+00:00"
+  "updated_at_utc": "2026-12-07T23:18:00.120644+00:00"
 }

@@ -5,7 +5,7 @@
   "validation": {
     "method": "5-split expanding-window time-series validation",
     "roc_auc": 0.9103432798563706,
-    "brier": 0.11374734426466293,
+    "brier": 0.11374734426466292,
     "status": "exploratory"
   },
   "baselines": {
@@ -16,61 +16,61 @@
     {
       "key": "wave_period_s",
       "label": "Wave period",
-      "coefficient": 1.7930303216616568,
-      "odds_ratio": 6.007629961852497
+      "coefficient": 1.7930303216616563,
+      "odds_ratio": 6.007629961852494
     },
     {
       "key": "wave_max_ft",
       "label": "Wave height",
-      "coefficient": 1.4599091839401532,
-      "odds_ratio": 4.305568495823267
+      "coefficient": 1.4599091839401537,
+      "odds_ratio": 4.30556849582327
     },
     {
       "key": "gust_max_mph",
       "label": "Max gust",
-      "coefficient": -0.5560421127577942,
-      "odds_ratio": 0.5734743247818436
+      "coefficient": -0.5560421127577945,
+      "odds_ratio": 0.5734743247818435
     },
     {
       "key": "season_cos",
       "label": "Season (cos)",
-      "coefficient": -0.5477386968575835,
+      "coefficient": -0.5477386968575834,
       "odds_ratio": 0.5782559450263306
     },
     {
       "key": "tide_range_ft",
       "label": "Tide range",
-      "coefficient": -0.48294706341613086,
-      "odds_ratio": 0.6169624823953047
+      "coefficient": -0.482947063416131,
+      "odds_ratio": 0.6169624823953046
     },
     {
       "key": "wind_max_mph",
       "label": "Max wind",
-      "coefficient": 0.42388398412781675,
-      "odds_ratio": 1.5278843246687188
+      "coefficient": 0.4238839841278166,
+      "odds_ratio": 1.5278843246687186
     },
     {
       "key": "season_sin",
       "label": "Season (sin)",
-      "coefficient": -0.37966535561268333,
+      "coefficient": -0.3796653556126832,
       "odds_ratio": 0.684090297890671
     },
     {
       "key": "precip_in",
       "label": "Rain",
-      "coefficient": 0.15357757781786863,
+      "coefficient": 0.1535775778178686,
       "odds_ratio": 1.1659982392125658
     },
     {
       "key": "swell_max_ft",
       "label": "Swell height",
-      "coefficient": 0.11892180908500091,
+      "coefficient": 0.11892180908500084,
       "odds_ratio": 1.1262818498369358
     },
     {
       "key": "swell_period_s",
       "label": "Swell period",
-      "coefficient": -0.026645763326958033,
+      "coefficient": -0.026645763326958047,
       "odds_ratio": 0.9737061028498605
     }
   ],
