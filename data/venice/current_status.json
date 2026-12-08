@@ -14,8 +14,8 @@
   "severity": 1,
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
-  "last_verified_at": "2026-12-08T16:26:27+00:00",
-  "last_checked_at": "2026-12-08T19:48:18.722703+00:00",
+  "last_verified_at": "2026-12-08T19:57:06+00:00",
+  "last_checked_at": "2026-12-08T20:36:55.111623+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -79,8 +79,8 @@
   ],
   "visitbeaches_observations": [
     {
-      "report_id": "78391",
-      "created_at": "2026-12-08T16:26:27+00:00",
+      "report_id": "78402",
+      "created_at": "2026-12-08T19:57:06+00:00",
       "latitude": 27.099903,
       "longitude": -82.460239,
       "ambassador": {
@@ -93,12 +93,12 @@
         "wind": [
           {
             "parameter": "Wind Direction",
-            "value": "WSW",
+            "value": "W",
             "unit": ""
           },
           {
             "parameter": "Wind Speed",
-            "value": "3.44",
+            "value": "6.91",
             "unit": "Mph"
           }
         ],
@@ -115,7 +115,7 @@
           },
           {
             "parameter": "Surf Type",
-            "value": "Wind Chop",
+            "value": "Shore Break",
             "unit": null
           },
           {
@@ -188,7 +188,7 @@
           "unit": "",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "WSW",
+          "value": "W",
           "selected_values": []
         },
         {
@@ -198,7 +198,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "3.44",
+          "value": "6.91",
           "selected_values": []
         },
         {
@@ -208,7 +208,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "80.22",
+          "value": "79.03",
           "selected_values": []
         },
         {
@@ -265,10 +265,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "10",
-              "name": "Wind Chop",
-              "value": "wind-chop",
-              "description": "Bumpy ocean and wave conditions due to moderate to strong winds or currents"
+              "id": "11",
+              "name": "Shore Break",
+              "value": "shore-break",
+              "description": "Waves breaking close to shore or shallow water."
             }
           ]
         },
@@ -424,7 +424,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 3.364,
+      "age_hours": 0.662,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -808,7 +808,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 4.088,
+      "age_hours": 4.898,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1192,7 +1192,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 4.098,
+      "age_hours": 4.907,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1542,7 +1542,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 24.02,
+      "age_hours": 24.83,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1892,7 +1892,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 28.169,
+      "age_hours": 28.979,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2276,7 +2276,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 28.192,
+      "age_hours": 29.002,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2677,7 +2677,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 46.264,
+      "age_hours": 47.074,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3061,7 +3061,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 51.061,
+      "age_hours": 51.871,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3445,7 +3445,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 72.298,
+      "age_hours": 73.108,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
