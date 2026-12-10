@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-09T13:31:53.894630+00:00",
+  "checked_at": "2026-12-10T04:29:17.481753+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Panama City Beach",
@@ -373,7 +373,7 @@
       "beach_location": "Panama City Beach, FL",
       "beach_latitude": 30.227076,
       "beach_longitude": -85.900616,
-      "age_hours": 0.137,
+      "age_hours": 15.094,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -723,7 +723,7 @@
       "beach_location": "Panama City Beach, FL",
       "beach_latitude": 30.227076,
       "beach_longitude": -85.900616,
-      "age_hours": 190.89,
+      "age_hours": 205.847,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1073,7 +1073,7 @@
       "beach_location": "Panama City Beach, FL",
       "beach_latitude": 30.227076,
       "beach_longitude": -85.900616,
-      "age_hours": 385.16,
+      "age_hours": 400.117,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -1432,7 +1432,7 @@
     "beach_location": "Panama City Beach, FL",
     "beach_latitude": 30.227076,
     "beach_longitude": -85.900616,
-    "age_hours": 0.137,
+    "age_hours": 15.094,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
@@ -1441,7 +1441,7 @@
     "state": "agree",
     "knowthegulf_flag": "Yellow",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-09T04:59:11.658079-06:00",
+    "knowthegulf_last_verified_at": "2026-12-09T22:09:31.285270-06:00",
     "visitbeaches_flag": "Yellow",
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-09T13:23:40+00:00",

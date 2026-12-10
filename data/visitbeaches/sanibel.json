@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-09T13:32:13.876909+00:00",
+  "checked_at": "2026-12-10T04:29:33.798608+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Sanibel",
@@ -374,7 +374,7 @@
       "beach_location": "Captiva, FL",
       "beach_latitude": 26.522131,
       "beach_longitude": -82.193346,
-      "age_hours": 0.148,
+      "age_hours": 15.104,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -724,8 +724,8 @@
       "beach_location": "Captiva, FL",
       "beach_latitude": 26.522131,
       "beach_longitude": -82.193346,
-      "age_hours": 23.539,
-      "fresh": true,
+      "age_hours": 38.495,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -1074,12 +1074,12 @@
       "beach_location": "Captiva, FL",
       "beach_latitude": 26.522131,
       "beach_longitude": -82.193346,
-      "age_hours": 47.793,
+      "age_hours": 62.749,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
   ],
-  "fresh_observation_count": 2,
+  "fresh_observation_count": 1,
   "flag": "Yellow",
   "purple": false,
   "flag_conflict": false,
@@ -1433,7 +1433,7 @@
     "beach_location": "Captiva, FL",
     "beach_latitude": 26.522131,
     "beach_longitude": -82.193346,
-    "age_hours": 0.148,
+    "age_hours": 15.104,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
@@ -1442,11 +1442,11 @@
     "state": "agree",
     "knowthegulf_flag": "Yellow",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-08T13:59:52+00:00",
+    "knowthegulf_last_verified_at": "2026-12-09T13:23:20+00:00",
     "visitbeaches_flag": "Yellow",
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-09T13:23:20+00:00",
-    "visitbeaches_fresh_observation_count": 2,
+    "visitbeaches_fresh_observation_count": 1,
     "visitbeaches_flag_conflict": false
   },
   "shadow_mode": true,
