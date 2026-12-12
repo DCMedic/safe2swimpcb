@@ -14,8 +14,8 @@
   "severity": 3,
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
-  "last_verified_at": "2026-12-11T17:31:14+00:00",
-  "last_checked_at": "2026-12-11T18:25:58.654535+00:00",
+  "last_verified_at": "2026-12-11T19:05:35+00:00",
+  "last_checked_at": "2026-12-12T03:55:56.043632+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -72,15 +72,15 @@
       }
     }
   ],
-  "visitbeaches_fresh_observation_count": 6,
+  "visitbeaches_fresh_observation_count": 3,
   "visitbeaches_flag_conflict": false,
   "visitbeaches_fresh_distinct_flags": [
     "Red"
   ],
   "visitbeaches_observations": [
     {
-      "report_id": "78532",
-      "created_at": "2026-12-11T17:31:14+00:00",
+      "report_id": "78534",
+      "created_at": "2026-12-11T19:05:35+00:00",
       "latitude": 27.099903,
       "longitude": -82.460239,
       "ambassador": {
@@ -98,14 +98,14 @@
           },
           {
             "parameter": "Wind Speed",
-            "value": "14.97",
+            "value": "12.66",
             "unit": "Mph"
           }
         ],
         "surf": [
           {
             "parameter": "Rip Currents",
-            "value": "Present",
+            "value": "None",
             "unit": null
           },
           {
@@ -115,7 +115,7 @@
           },
           {
             "parameter": "Surf Type",
-            "value": "Heavy Surf",
+            "value": "Ground Swell",
             "unit": null
           },
           {
@@ -124,14 +124,14 @@
             "unit": null
           }
         ],
-        "water_color": "Moderate",
+        "water_color": "Dark",
         "water_temperature": {
           "value": "73",
           "unit": "\u00b0F"
         },
         "respiratory_irritation": "None",
         "dead_fish": "None",
-        "crowd": "Few"
+        "crowd": "None"
       },
       "parameters": [
         {
@@ -198,7 +198,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "14.97",
+          "value": "12.66",
           "selected_values": []
         },
         {
@@ -208,7 +208,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "65.77",
+          "value": "66.72",
           "selected_values": []
         },
         {
@@ -231,9 +231,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "18",
-              "name": "Present",
-              "value": "present",
+              "id": "19",
+              "name": "None",
+              "value": "none",
               "description": null
             }
           ]
@@ -265,10 +265,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "13",
-              "name": "Heavy Surf",
-              "value": "heavy-suf",
-              "description": "Powerful breaking waves."
+              "id": "12",
+              "name": "Ground Swell",
+              "value": "ground-swell",
+              "description": "Waves traveling from far distances, no longer influenced by winds."
             }
           ]
         },
@@ -299,10 +299,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "21",
-              "name": "Moderate",
-              "value": "moderate",
-              "description": "A light tint."
+              "id": "22",
+              "name": "Dark",
+              "value": "dark",
+              "description": "Thick or murky water."
             }
           ]
         },
@@ -334,57 +334,6 @@
           ]
         },
         {
-          "parameter_id": "21",
-          "parameter": "Biogenic",
-          "prompt": null,
-          "unit": null,
-          "category": "Beach Debris",
-          "category_slug": "beach-debris",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "43",
-              "name": "Some",
-              "value": "some",
-              "description": "Sporadic deposits of beach debris washed ashore."
-            }
-          ]
-        },
-        {
-          "parameter_id": "20",
-          "parameter": "Anthropogenic",
-          "prompt": null,
-          "unit": null,
-          "category": "Beach Debris",
-          "category_slug": "beach-debris",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "39",
-              "name": "None",
-              "value": "none",
-              "description": "No litter in sight."
-            }
-          ]
-        },
-        {
-          "parameter_id": "19",
-          "parameter": "Beach Debris Location",
-          "prompt": null,
-          "unit": null,
-          "category": "Beach Debris",
-          "category_slug": "beach-debris",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "37",
-              "name": "Water",
-              "value": "water",
-              "description": null
-            }
-          ]
-        },
-        {
           "parameter_id": "18",
           "parameter": "Beach Debris",
           "prompt": null,
@@ -394,9 +343,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "34",
-              "name": "Some",
-              "value": "some",
+              "id": "33",
+              "name": "None",
+              "value": "none",
               "description": null
             }
           ]
@@ -462,10 +411,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "59",
-              "name": "Few",
-              "value": "few",
-              "description": "Beachgoers are easily spaced 6 ft or more apart."
+              "id": "58",
+              "name": "None",
+              "value": "none",
+              "description": "Sporadic beachgoers."
             }
           ]
         }
@@ -475,7 +424,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 0.912,
+      "age_hours": 8.839,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -859,7 +808,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 2.625,
+      "age_hours": 12.125,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1243,7 +1192,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 2.637,
+      "age_hours": 12.136,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1644,8 +1593,8 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 21.393,
-      "fresh": true,
+      "age_hours": 30.893,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -2079,8 +2028,8 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 21.895,
-      "fresh": true,
+      "age_hours": 31.394,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -2514,8 +2463,8 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 21.906,
-      "fresh": true,
+      "age_hours": 31.405,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -2898,7 +2847,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 45.399,
+      "age_hours": 54.898,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3248,7 +3197,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 45.408,
+      "age_hours": 54.907,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3649,7 +3598,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 46.898,
+      "age_hours": 56.398,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
