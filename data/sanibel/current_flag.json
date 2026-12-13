@@ -13,7 +13,7 @@
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
   "last_verified_at": "2026-12-13T14:07:28+00:00",
-  "last_checked_at": "2026-12-13T15:02:02.496607+00:00",
+  "last_checked_at": "2026-12-13T19:27:38.110524+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -42,7 +42,7 @@
       }
     }
   ],
-  "visitbeaches_fresh_observation_count": 2,
+  "visitbeaches_fresh_observation_count": 1,
   "visitbeaches_flag_conflict": false,
   "visitbeaches_fresh_distinct_flags": [
     "Green"
@@ -428,7 +428,7 @@
       "beach_location": "Captiva, FL",
       "beach_latitude": 26.522131,
       "beach_longitude": -82.193346,
-      "age_hours": 0.909,
+      "age_hours": 5.336,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -778,8 +778,8 @@
       "beach_location": "Captiva, FL",
       "beach_latitude": 26.522131,
       "beach_longitude": -82.193346,
-      "age_hours": 22.75,
-      "fresh": true,
+      "age_hours": 27.176,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -1128,7 +1128,7 @@
       "beach_location": "Captiva, FL",
       "beach_latitude": 26.522131,
       "beach_longitude": -82.193346,
-      "age_hours": 46.222,
+      "age_hours": 50.649,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
