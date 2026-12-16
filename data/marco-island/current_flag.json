@@ -9,10 +9,10 @@
   "purple": false,
   "label": "Red",
   "severity": 3,
-  "status": "explicit_flag_verified",
-  "provenance_tier": "primary_visitbeaches_ambassador",
+  "status": "visitbeaches_last_verified_flag",
+  "provenance_tier": "last_verified_visitbeaches_ambassador",
   "last_verified_at": "2026-12-15T14:50:50+00:00",
-  "last_checked_at": "2026-12-16T12:35:40.905928+00:00",
+  "last_checked_at": "2026-12-16T15:00:41.099416+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -20,7 +20,7 @@
   "official_authority": "Collier County Pollution Control / Mote Marine Laboratory",
   "official_authority_url": "https://www.collier.gov/County-Development/Transportation-Management/Pollution-Control/Red-Tide/Red-Tide-Status",
   "source_reachable": true,
-  "explicit_flag_evidence": "VisitBeaches Beach Ambassador report(s): Red",
+  "explicit_flag_evidence": "VisitBeaches last explicit Ambassador flag report 78677",
   "flag_expected_from_source": false,
   "stale_after_hours": 24,
   "update_note": "Collier County directs users to VisitBeaches for current conditions. A flag is displayed only when explicitly reported upstream.",
@@ -41,11 +41,9 @@
       }
     }
   ],
-  "visitbeaches_fresh_observation_count": 1,
+  "visitbeaches_fresh_observation_count": 0,
   "visitbeaches_flag_conflict": false,
-  "visitbeaches_fresh_distinct_flags": [
-    "Red"
-  ],
+  "visitbeaches_fresh_distinct_flags": [],
   "visitbeaches_observations": [
     {
       "report_id": "78677",
@@ -464,8 +462,8 @@
       "beach_location": "Marco Island, FL",
       "beach_latitude": 25.911738,
       "beach_longitude": -81.72877,
-      "age_hours": 21.747,
-      "fresh": true,
+      "age_hours": 24.164,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -800,7 +798,7 @@
       "beach_location": "Marco Island, FL",
       "beach_latitude": 25.911738,
       "beach_longitude": -81.72877,
-      "age_hours": 92.528,
+      "age_hours": 94.945,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1136,7 +1134,7 @@
       "beach_location": "Marco Island, FL",
       "beach_latitude": 25.911738,
       "beach_longitude": -81.72877,
-      "age_hours": 116.521,
+      "age_hours": 118.938,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
