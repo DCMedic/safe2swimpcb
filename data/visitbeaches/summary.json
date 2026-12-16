@@ -6,11 +6,11 @@
   "locations": {
     "pcb": {
       "matched_beaches": 1,
-      "fresh_observations": 1,
-      "visitbeaches_flag": "Double Red",
+      "fresh_observations": 0,
+      "visitbeaches_flag": null,
       "visitbeaches_purple": false,
       "flag_conflict": false,
-      "comparison": "agree",
+      "comparison": "no_fresh_visitbeaches_flag",
       "error": null
     },
     "destin": {
@@ -33,20 +33,20 @@
     },
     "navarre-beach": {
       "matched_beaches": 1,
-      "fresh_observations": 1,
-      "visitbeaches_flag": "Red",
+      "fresh_observations": 0,
+      "visitbeaches_flag": null,
       "visitbeaches_purple": false,
       "flag_conflict": false,
-      "comparison": "flag_disagreement",
+      "comparison": "no_fresh_visitbeaches_flag",
       "error": null
     },
     "pensacola-beach": {
       "matched_beaches": 1,
       "fresh_observations": 1,
-      "visitbeaches_flag": "Red",
+      "visitbeaches_flag": "Yellow",
       "visitbeaches_purple": false,
       "flag_conflict": false,
-      "comparison": "flag_disagreement",
+      "comparison": "agree",
       "error": null
     },
     "south-walton": {
@@ -106,10 +106,10 @@
     "venice": {
       "matched_beaches": 3,
       "fresh_observations": 2,
-      "visitbeaches_flag": "Yellow",
+      "visitbeaches_flag": null,
       "visitbeaches_purple": false,
-      "flag_conflict": false,
-      "comparison": "agree",
+      "flag_conflict": true,
+      "comparison": "visitbeaches_internal_conflict",
       "error": null
     },
     "sanibel": {
@@ -141,11 +141,11 @@
     },
     "marco-island": {
       "matched_beaches": 1,
-      "fresh_observations": 0,
-      "visitbeaches_flag": null,
+      "fresh_observations": 1,
+      "visitbeaches_flag": "Red",
       "visitbeaches_purple": false,
       "flag_conflict": false,
-      "comparison": "no_fresh_visitbeaches_flag",
+      "comparison": "agree",
       "error": null
     }
   }
