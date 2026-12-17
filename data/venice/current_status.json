@@ -15,7 +15,7 @@
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
   "last_verified_at": "2026-12-17T21:32:42+00:00",
-  "last_checked_at": "2026-12-17T21:59:06.404239+00:00",
+  "last_checked_at": "2026-12-17T23:05:18.279265+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -475,7 +475,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 0.439,
+      "age_hours": 1.543,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -859,7 +859,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 5.072,
+      "age_hours": 6.176,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1243,7 +1243,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 5.08,
+      "age_hours": 6.185,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1593,7 +1593,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 24.977,
+      "age_hours": 26.081,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1943,7 +1943,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 28.482,
+      "age_hours": 29.587,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2327,7 +2327,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 30.862,
+      "age_hours": 31.966,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2711,7 +2711,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 49.351,
+      "age_hours": 50.455,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3146,7 +3146,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 54.009,
+      "age_hours": 55.113,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3547,7 +3547,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 72.659,
+      "age_hours": 73.763,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
