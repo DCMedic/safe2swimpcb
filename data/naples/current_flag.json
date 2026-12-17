@@ -15,7 +15,7 @@
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
   "last_verified_at": "2026-12-16T20:19:52+00:00",
-  "last_checked_at": "2026-12-17T18:27:15.415471+00:00",
+  "last_checked_at": "2026-12-17T19:25:11.182885+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -424,7 +424,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 22.122,
+      "age_hours": 23.088,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -780,7 +780,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 44.553,
+      "age_hours": 45.519,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1130,7 +1130,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 49.969,
+      "age_hours": 50.934,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1466,7 +1466,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 74.485,
+      "age_hours": 75.451,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1816,7 +1816,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 75.036,
+      "age_hours": 76.001,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2166,7 +2166,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 95.579,
+      "age_hours": 96.545,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2516,7 +2516,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 97.55,
+      "age_hours": 98.515,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2866,7 +2866,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 98.396,
+      "age_hours": 99.362,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3202,7 +3202,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 119.614,
+      "age_hours": 120.58,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3586,7 +3586,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 122.926,
+      "age_hours": 123.891,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3936,7 +3936,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 772.412,
+      "age_hours": 773.377,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -4286,7 +4286,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 796.548,
+      "age_hours": 797.514,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -4294,46 +4294,5 @@
   "method": "Structured Mote Marine Laboratory BCRS GraphQL Beach Ambassador reports. Community Reports are excluded. A regional flag is published only when fresh explicit Ambassador flag observations agree; stale explicit reports remain visible as last verified information.",
   "safety_note": "Only an explicit Beach Ambassador warning-flag observation is displayed as a flag. Community Reports, rip-current risk, weather, surf, red-tide status, water quality, legends, and generic hazard scores are never converted into a Florida warning flag. Posted flags and lifeguard instructions control.",
   "flag_schema": "Florida Beach Warning Flag terminology v1",
-  "flag_terms_note": "Official current wording is normalized as: Water Closed to Public=Double Red; High Hazard or High Surf and/or Currents=Red; Medium/Moderate Hazard or Moderate Surf and/or Currents=Yellow; Low Hazard or Calm Conditions, Exercise Caution=Green; Dangerous Marine Life=Purple. Purple is an independent overlay. Forecast rip-current risk is not converted into a flag. Generic current-text evidence is bounded before legend, warning, rules, FAQ, and safety-education sections.",
-  "visitbeaches_evidence": {
-    "source": "Mote Marine Laboratory Beach Conditions Reporting System / VisitBeaches",
-    "source_url": "https://visitbeaches.org/map",
-    "source_data_url": "https://api.visitbeaches.org/graphql",
-    "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-    "state": "corroborated",
-    "reason": "Primary current-status source agrees with fresh VisitBeaches Ambassador observation",
-    "flag": "Yellow",
-    "purple": false,
-    "report_at": "2026-12-16T20:19:52+00:00",
-    "fresh_observation_count": 1,
-    "matched_beaches": [
-      {
-        "id": "29",
-        "name": "Vanderbilt Beach",
-        "location": "North Naples, FL"
-      },
-      {
-        "id": "30",
-        "name": "Seagate Beach",
-        "location": "Naples, FL"
-      },
-      {
-        "id": "49",
-        "name": "Naples Pier",
-        "location": "Naples, FL"
-      },
-      {
-        "id": "28",
-        "name": "Barefoot Beach",
-        "location": "Bonita Springs, FL"
-      }
-    ],
-    "flag_conflict": false,
-    "fresh_distinct_flags": [
-      "Yellow"
-    ],
-    "checked_at": "2026-12-17T18:36:58.627834+00:00",
-    "publication_action": "corroboration_only"
-  },
-  "multi_source_confidence": "corroborated"
+  "flag_terms_note": "Official current wording is normalized as: Water Closed to Public=Double Red; High Hazard or High Surf and/or Currents=Red; Medium/Moderate Hazard or Moderate Surf and/or Currents=Yellow; Low Hazard or Calm Conditions, Exercise Caution=Green; Dangerous Marine Life=Purple. Purple is an independent overlay. Forecast rip-current risk is not converted into a flag. Generic current-text evidence is bounded before legend, warning, rules, FAQ, and safety-education sections."
 }
