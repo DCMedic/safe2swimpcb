@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-18T18:20:30.572434+00:00",
+  "checked_at": "2026-12-18T23:01:17.636539+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Venice Beach",
@@ -58,8 +58,8 @@
   ],
   "observations": [
     {
-      "report_id": "78806",
-      "created_at": "2026-12-18T15:30:06+00:00",
+      "report_id": "78822",
+      "created_at": "2026-12-18T21:33:31+00:00",
       "latitude": 27.1136,
       "longitude": -82.469,
       "ambassador": {
@@ -77,7 +77,7 @@
           },
           {
             "parameter": "Wind Speed",
-            "value": "16.11",
+            "value": "13.8",
             "unit": "Mph"
           }
         ],
@@ -177,7 +177,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "16.11",
+          "value": "13.8",
           "selected_values": []
         },
         {
@@ -187,7 +187,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "64.11",
+          "value": "67.1",
           "selected_values": []
         },
         {
@@ -403,13 +403,13 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 2.84,
+      "age_hours": 1.463,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
     {
-      "report_id": "78801",
-      "created_at": "2026-12-18T15:04:01+00:00",
+      "report_id": "78817",
+      "created_at": "2026-12-18T19:56:23+00:00",
       "latitude": 27.099903,
       "longitude": -82.460239,
       "ambassador": {
@@ -427,7 +427,7 @@
           },
           {
             "parameter": "Wind Speed",
-            "value": "17.27",
+            "value": "10.36",
             "unit": "Mph"
           }
         ],
@@ -449,7 +449,7 @@
           },
           {
             "parameter": "Surf Intensity",
-            "value": "Moderate",
+            "value": "Calm",
             "unit": null
           }
         ],
@@ -527,7 +527,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "17.27",
+          "value": "10.36",
           "selected_values": []
         },
         {
@@ -537,7 +537,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "63.16",
+          "value": "69.08",
           "selected_values": []
         },
         {
@@ -611,9 +611,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "7",
-              "name": "Moderate",
-              "value": "moderate",
+              "id": "6",
+              "name": "Calm",
+              "value": "calm",
               "description": null
             }
           ]
@@ -753,7 +753,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 3.275,
+      "age_hours": 3.082,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1137,7 +1137,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 3.281,
+      "age_hours": 7.961,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1538,8 +1538,8 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 20.797,
-      "fresh": true,
+      "age_hours": 25.477,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -1922,7 +1922,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 25.43,
+      "age_hours": 30.11,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2306,7 +2306,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 25.438,
+      "age_hours": 30.118,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2656,7 +2656,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 45.335,
+      "age_hours": 50.015,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3006,7 +3006,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 48.84,
+      "age_hours": 53.52,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3390,22 +3390,22 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 51.22,
+      "age_hours": 55.9,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
   ],
-  "fresh_observation_count": 4,
+  "fresh_observation_count": 3,
   "flag": "Green",
   "purple": false,
   "flag_conflict": false,
   "fresh_distinct_flags": [
     "Green"
   ],
-  "newest_report_at": "2026-12-18T15:30:06+00:00",
+  "newest_report_at": "2026-12-18T21:33:31+00:00",
   "newest_flag_report": {
-    "report_id": "78806",
-    "created_at": "2026-12-18T15:30:06+00:00",
+    "report_id": "78822",
+    "created_at": "2026-12-18T21:33:31+00:00",
     "latitude": 27.1136,
     "longitude": -82.469,
     "ambassador": {
@@ -3423,7 +3423,7 @@
         },
         {
           "parameter": "Wind Speed",
-          "value": "16.11",
+          "value": "13.8",
           "unit": "Mph"
         }
       ],
@@ -3523,7 +3523,7 @@
         "unit": "Mph",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "16.11",
+        "value": "13.8",
         "selected_values": []
       },
       {
@@ -3533,7 +3533,7 @@
         "unit": "\u00b0F",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "64.11",
+        "value": "67.1",
         "selected_values": []
       },
       {
@@ -3749,7 +3749,7 @@
     "beach_location": "Nokomis, FL",
     "beach_latitude": 27.1136,
     "beach_longitude": -82.469,
-    "age_hours": 2.84,
+    "age_hours": 1.463,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
@@ -3758,11 +3758,11 @@
     "state": "agree",
     "knowthegulf_flag": "Green",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-18T15:30:06+00:00",
+    "knowthegulf_last_verified_at": "2026-12-18T21:33:31+00:00",
     "visitbeaches_flag": "Green",
     "visitbeaches_purple": false,
-    "visitbeaches_newest_report_at": "2026-12-18T15:30:06+00:00",
-    "visitbeaches_fresh_observation_count": 4,
+    "visitbeaches_newest_report_at": "2026-12-18T21:33:31+00:00",
+    "visitbeaches_fresh_observation_count": 3,
     "visitbeaches_flag_conflict": false
   },
   "shadow_mode": true,
