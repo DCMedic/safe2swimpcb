@@ -14,8 +14,8 @@
   "severity": 1,
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
-  "last_verified_at": "2026-12-18T15:04:43+00:00",
-  "last_checked_at": "2026-12-18T15:27:16.478405+00:00",
+  "last_verified_at": "2026-12-18T15:30:06+00:00",
+  "last_checked_at": "2026-12-18T15:51:49.816675+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -79,8 +79,8 @@
   ],
   "visitbeaches_observations": [
     {
-      "report_id": "78802",
-      "created_at": "2026-12-18T15:04:43+00:00",
+      "report_id": "78806",
+      "created_at": "2026-12-18T15:30:06+00:00",
       "latitude": 27.1136,
       "longitude": -82.469,
       "ambassador": {
@@ -93,12 +93,12 @@
         "wind": [
           {
             "parameter": "Wind Direction",
-            "value": "NNE",
+            "value": "NE",
             "unit": ""
           },
           {
             "parameter": "Wind Speed",
-            "value": "17.27",
+            "value": "16.11",
             "unit": "Mph"
           }
         ],
@@ -110,12 +110,12 @@
           },
           {
             "parameter": "Surf Height",
-            "value": "1-2 feet (0.3-0.6 m)",
+            "value": "0-1 feet (0-0.3 m)",
             "unit": null
           },
           {
             "parameter": "Surf Type",
-            "value": "Wind Chop",
+            "value": "Calm",
             "unit": null
           },
           {
@@ -131,7 +131,7 @@
         },
         "respiratory_irritation": "None",
         "dead_fish": "None",
-        "crowd": "Few"
+        "crowd": "None"
       },
       "parameters": [
         {
@@ -188,7 +188,7 @@
           "unit": "",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "NNE",
+          "value": "NE",
           "selected_values": []
         },
         {
@@ -198,7 +198,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "17.27",
+          "value": "16.11",
           "selected_values": []
         },
         {
@@ -208,7 +208,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "63.07",
+          "value": "64.11",
           "selected_values": []
         },
         {
@@ -248,9 +248,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "15",
-              "name": "1-2 feet (0.3-0.6 m)",
-              "value": "1-2",
+              "id": "14",
+              "name": "0-1 feet (0-0.3 m)",
+              "value": "0-1",
               "description": null
             }
           ]
@@ -265,10 +265,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "10",
-              "name": "Wind Chop",
-              "value": "wind-chop",
-              "description": "Bumpy ocean and wave conditions due to moderate to strong winds or currents"
+              "id": "9",
+              "name": "Calm",
+              "value": "calm",
+              "description": null
             }
           ]
         },
@@ -317,40 +317,6 @@
           "selected_values": []
         },
         {
-          "parameter_id": "17",
-          "parameter": "Drift Algae Location",
-          "prompt": null,
-          "unit": null,
-          "category": "Drift Algae",
-          "category_slug": "drift-algae",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "32",
-              "name": "Beach & Water",
-              "value": "beach-and-water",
-              "description": null
-            }
-          ]
-        },
-        {
-          "parameter_id": "16",
-          "parameter": "Drift Algae Type",
-          "prompt": null,
-          "unit": null,
-          "category": "Drift Algae",
-          "category_slug": "drift-algae",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "28",
-              "name": "Brown Macroalgae",
-              "value": "brown-macroalgea",
-              "description": null
-            }
-          ]
-        },
-        {
           "parameter_id": "15",
           "parameter": "Drift Algae",
           "prompt": null,
@@ -360,10 +326,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "24",
-              "name": "Some",
-              "value": "some",
-              "description": "Clumps of drift algae."
+              "id": "23",
+              "name": "None",
+              "value": "none",
+              "description": "No drift algae in sight."
             }
           ]
         },
@@ -445,10 +411,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "59",
-              "name": "Few",
-              "value": "few",
-              "description": "Beachgoers are easily spaced 6 ft or more apart."
+              "id": "58",
+              "name": "None",
+              "value": "none",
+              "description": "Sporadic beachgoers."
             }
           ]
         }
@@ -458,7 +424,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 0.375,
+      "age_hours": 0.361,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -808,7 +774,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 0.387,
+      "age_hours": 0.796,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1192,7 +1158,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 0.393,
+      "age_hours": 0.803,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1593,7 +1559,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 17.909,
+      "age_hours": 18.318,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1977,7 +1943,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 22.542,
+      "age_hours": 22.951,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -2361,7 +2327,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 22.55,
+      "age_hours": 22.96,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -2711,7 +2677,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 42.447,
+      "age_hours": 42.856,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3061,7 +3027,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 45.952,
+      "age_hours": 46.362,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3445,7 +3411,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 48.332,
+      "age_hours": 48.741,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
