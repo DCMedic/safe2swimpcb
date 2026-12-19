@@ -96,20 +96,20 @@
     },
     "siesta-key": {
       "matched_beaches": 2,
-      "fresh_observations": 3,
-      "visitbeaches_flag": "Green",
+      "fresh_observations": 2,
+      "visitbeaches_flag": null,
       "visitbeaches_purple": false,
-      "flag_conflict": false,
-      "comparison": "visitbeaches_fills_current_gap",
+      "flag_conflict": true,
+      "comparison": "visitbeaches_internal_conflict",
       "error": null
     },
     "venice": {
       "matched_beaches": 3,
-      "fresh_observations": 5,
-      "visitbeaches_flag": "Green",
+      "fresh_observations": 3,
+      "visitbeaches_flag": null,
       "visitbeaches_purple": false,
-      "flag_conflict": false,
-      "comparison": "agree",
+      "flag_conflict": true,
+      "comparison": "visitbeaches_internal_conflict",
       "error": null
     },
     "sanibel": {
