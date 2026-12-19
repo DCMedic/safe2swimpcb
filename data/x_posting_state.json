@@ -46,6 +46,13 @@
         },
         "posts": 1
       },
+      "ktg_flags_202612": {
+        "estimated_spend_usd": 0.2,
+        "landings": {
+          "flags": 1
+        },
+        "posts": 1
+      },
       "ktg_home_202609": {
         "estimated_spend_usd": 0.2,
         "landings": {
@@ -89,7 +96,7 @@
         "posts": 1
       }
     },
-    "link_posts": 15
+    "link_posts": 16
   },
   "flag_state": {
     "Destin": "Double Red",
@@ -98,11 +105,10 @@
     "Panama City Beach": "Yellow",
     "Pensacola Beach": "Yellow"
   },
-  "last_link_post_at": "2026-12-01T20:06:49.413076-06:00",
-  "last_posted_at": "2026-12-18T09:27:31.337489-06:00",
-  "lifetime_estimated_spend_usd": 4.755,
+  "last_link_post_at": "2026-12-18T18:44:40.834337-06:00",
+  "last_posted_at": "2026-12-18T18:44:40.834337-06:00",
+  "lifetime_estimated_spend_usd": 4.955,
   "recent_fingerprints": [
-    "519e4bc5cddbb59c",
     "609e8d749dc3600d",
     "cd16a68bdd517388",
     "b2c1754d97002b2d",
@@ -161,9 +167,10 @@
     "d7d05c08e3e59568",
     "4f0fc650f169219e",
     "35c5b9e9e1ae32ec",
-    "397118f694052afb"
+    "397118f694052afb",
+    "61d339428a53df59"
   ],
-  "sequence": 131,
+  "sequence": 132,
   "usage": {
     "2026-08": {
       "days": {
@@ -283,11 +290,11 @@
         "2026-12-12": 1,
         "2026-12-13": 2,
         "2026-12-17": 1,
-        "2026-12-18": 1
+        "2026-12-18": 2
       },
-      "estimated_spend_usd": 0.335,
-      "posts": 10,
-      "url_posts": 1
+      "estimated_spend_usd": 0.535,
+      "posts": 11,
+      "url_posts": 2
     }
   },
   "version": 1
