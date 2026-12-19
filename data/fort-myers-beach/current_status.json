@@ -12,7 +12,7 @@
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
   "last_verified_at": "2026-12-19T13:18:04+00:00",
-  "last_checked_at": "2026-12-19T14:45:04.802901+00:00",
+  "last_checked_at": "2026-12-19T15:58:22.144670+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -427,7 +427,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4237626,
       "beach_longitude": -81.9078,
-      "age_hours": 1.45,
+      "age_hours": 2.672,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -862,7 +862,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4237626,
       "beach_longitude": -81.9078,
-      "age_hours": 73.772,
+      "age_hours": 74.994,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1297,7 +1297,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4237626,
       "beach_longitude": -81.9078,
-      "age_hours": 217.08,
+      "age_hours": 218.302,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
