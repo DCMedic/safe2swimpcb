@@ -29,7 +29,24 @@
       "status": "checked"
     }
   },
-  "errors_sample": [],
+  "errors_sample": [
+    "snapshot 20160318174552 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160318174552id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160327182943 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160327182943id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160415140323 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160415140323id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160416151255 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160416151255id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160423230255 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160423230255id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160425051935 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160425051935id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160613095748 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160613095748id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160822224756 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160822224756id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160827102508 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160827102508id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20160924133858 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20160924133858id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20161008010523 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20161008010523id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20161010045157 http://www.visitpanamacitybeach.com/beach-alerts-iframe/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20161010045157id_/http://www.visitpanamacitybeach.com/beach-alerts-iframe/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20131014073226 http://www.visitpanamacitybeach.com/partners/resources/beach-safety/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20131014073226id_/http://www.visitpanamacitybeach.com/partners/resources/beach-safety/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20140715002930 http://www.visitpanamacitybeach.com:80/partners/resources/beach-safety/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20140715002930id_/http://www.visitpanamacitybeach.com:80/partners/resources/beach-safety/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20140913214520 http://www.visitpanamacitybeach.com:80/partners/resources/beach-safety/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20140913214520id_/http://www.visitpanamacitybeach.com:80/partners/resources/beach-safety/ (Caused by ResponseError('too many 503 error responses'))",
+    "snapshot 20150513104600 http://www.visitpanamacitybeach.com:80/partners/resources/beach-safety/: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20150513104600id_/http://www.visitpanamacitybeach.com:80/partners/resources/beach-safety/ (Caused by ResponseError('too many 503 error responses'))"
+  ],
   "evidence_policy": "Wayback captures are discovery evidence only. No candidate is merged into the Safe2Swim flag master until independently audited against an authoritative or contemporaneous source.",
   "next_sources_to_pursue": [
     "City of Panama City Beach / Beach & Surf Patrol retained operational logs",
@@ -38,5 +55,5 @@
     "Archived Visit Panama City Beach current-condition pages and embedded flag widgets",
     "Contemporaneous local media reports only as corroborating evidence, not primary labels"
   ],
-  "updated_at_utc": "2026-12-13T02:04:31.710319+00:00"
+  "updated_at_utc": "2026-12-19T15:56:47.247067+00:00"
 }
