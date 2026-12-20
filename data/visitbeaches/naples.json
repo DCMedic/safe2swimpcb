@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-20T09:42:31.694909+00:00",
+  "checked_at": "2026-12-20T17:55:28.003274+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Vanderbilt Beach",
@@ -402,8 +402,8 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 19.183,
-      "fresh": true,
+      "age_hours": 27.398,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -738,7 +738,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 85.378,
+      "age_hours": 93.593,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1094,7 +1094,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 107.809,
+      "age_hours": 116.024,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1444,7 +1444,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 113.224,
+      "age_hours": 121.44,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1780,7 +1780,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 137.74,
+      "age_hours": 145.956,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2130,7 +2130,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 138.291,
+      "age_hours": 146.507,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2480,7 +2480,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 158.835,
+      "age_hours": 167.05,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2830,7 +2830,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 161.652,
+      "age_hours": 169.868,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3166,7 +3166,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 182.87,
+      "age_hours": 191.085,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3550,7 +3550,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 186.181,
+      "age_hours": 194.397,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3900,7 +3900,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 835.667,
+      "age_hours": 843.883,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -4250,18 +4250,16 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 859.804,
+      "age_hours": 868.019,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
   ],
-  "fresh_observation_count": 1,
-  "flag": "Green",
+  "fresh_observation_count": 0,
+  "flag": null,
   "purple": false,
   "flag_conflict": false,
-  "fresh_distinct_flags": [
-    "Green"
-  ],
+  "fresh_distinct_flags": [],
   "newest_report_at": "2026-12-19T14:31:34+00:00",
   "newest_flag_report": {
     "report_id": "78836",
@@ -4595,20 +4593,20 @@
     "beach_location": "Bonita Springs, FL",
     "beach_latitude": 26.301713,
     "beach_longitude": -81.834758,
-    "age_hours": 19.183,
-    "fresh": true,
+    "age_hours": 27.398,
+    "fresh": false,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
-    "state": "agree",
+    "state": "no_fresh_visitbeaches_flag",
     "knowthegulf_flag": "Green",
     "knowthegulf_purple": false,
     "knowthegulf_last_verified_at": "2026-12-19T14:31:34+00:00",
-    "visitbeaches_flag": "Green",
+    "visitbeaches_flag": null,
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-19T14:31:34+00:00",
-    "visitbeaches_fresh_observation_count": 1,
+    "visitbeaches_fresh_observation_count": 0,
     "visitbeaches_flag_conflict": false
   },
   "shadow_mode": true,
