@@ -30,12 +30,12 @@
     "source_url": "https://visitbeaches.org/map",
     "source_data_url": "https://api.visitbeaches.org/graphql",
     "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-    "state": "conflict",
-    "reason": "VisitBeaches has conflicting fresh Ambassador flag observations",
-    "flag": null,
+    "state": "source_disagreement",
+    "reason": "Fresh primary source and fresh VisitBeaches Ambassador flag disagree",
+    "flag": "Yellow",
     "purple": false,
-    "report_at": "2026-12-19T14:29:42+00:00",
-    "fresh_observation_count": 2,
+    "report_at": "2026-12-19T23:15:27+00:00",
+    "fresh_observation_count": 1,
     "matched_beaches": [
       {
         "id": "18",
@@ -43,13 +43,12 @@
         "location": "Pensacola, FL"
       }
     ],
-    "flag_conflict": true,
+    "flag_conflict": false,
     "fresh_distinct_flags": [
-      "Green",
       "Yellow"
     ],
-    "checked_at": "2026-12-19T22:29:45.525003+00:00",
+    "checked_at": "2026-12-20T02:16:07.612969+00:00",
     "publication_action": "corroboration_only"
   },
-  "multi_source_confidence": "conflict"
+  "multi_source_confidence": "source_disagreement"
 }
