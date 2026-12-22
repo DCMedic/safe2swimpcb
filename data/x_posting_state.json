@@ -103,13 +103,12 @@
     "Navarre Beach": "Single Red",
     "Okaloosa Island": "Double Red",
     "Panama City Beach": "Yellow",
-    "Pensacola Beach": "Yellow"
+    "Pensacola Beach": "Single Red"
   },
   "last_link_post_at": "2026-12-18T18:44:40.834337-06:00",
-  "last_posted_at": "2026-12-22T09:09:40.609763-06:00",
-  "lifetime_estimated_spend_usd": 5.0,
+  "last_posted_at": "2026-12-22T14:28:43.227913-06:00",
+  "lifetime_estimated_spend_usd": 5.015,
   "recent_fingerprints": [
-    "d5a007320803173d",
     "1dde27d83813e5db",
     "4d7f6483a4fdc3fa",
     "5bc11315423942c0",
@@ -168,9 +167,10 @@
     "61d339428a53df59",
     "a37867f93056bb6c",
     "c71f920eeccd120f",
-    "308dd186eadd439e"
+    "308dd186eadd439e",
+    "b2c1754d97002b2d"
   ],
-  "sequence": 135,
+  "sequence": 136,
   "usage": {
     "2026-08": {
       "days": {
@@ -293,10 +293,10 @@
         "2026-12-18": 2,
         "2026-12-20": 1,
         "2026-12-21": 1,
-        "2026-12-22": 1
+        "2026-12-22": 2
       },
-      "estimated_spend_usd": 0.58,
-      "posts": 14,
+      "estimated_spend_usd": 0.595,
+      "posts": 15,
       "url_posts": 2
     }
   },
