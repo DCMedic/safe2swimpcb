@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-22T04:06:36.626321+00:00",
+  "checked_at": "2026-12-22T20:00:34.674615+00:00",
   "freshness_hours": 24,
   "aliases": [
     "St. George Island",
@@ -359,7 +359,7 @@
       "beach_location": "St. George Island, FL",
       "beach_latitude": 29.662236,
       "beach_longitude": -84.861462,
-      "age_hours": 87.059,
+      "age_hours": 102.959,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -695,7 +695,7 @@
       "beach_location": "St. George Island, FL",
       "beach_latitude": 29.662236,
       "beach_longitude": -84.861462,
-      "age_hours": 111.248,
+      "age_hours": 127.147,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1031,7 +1031,7 @@
       "beach_location": "St. George Island, FL",
       "beach_latitude": 29.662236,
       "beach_longitude": -84.861462,
-      "age_hours": 255.087,
+      "age_hours": 270.986,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -1374,16 +1374,16 @@
     "beach_location": "St. George Island, FL",
     "beach_latitude": 29.662236,
     "beach_longitude": -84.861462,
-    "age_hours": 87.059,
+    "age_hours": 102.959,
     "fresh": false,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
     "state": "no_fresh_visitbeaches_flag",
-    "knowthegulf_flag": "Yellow",
+    "knowthegulf_flag": "Red",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-21T21:57:03.946581-06:00",
+    "knowthegulf_last_verified_at": "2026-12-22T13:56:43.875069-06:00",
     "visitbeaches_flag": null,
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-18T13:03:03+00:00",
