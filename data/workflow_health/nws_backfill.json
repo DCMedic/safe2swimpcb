@@ -1,9 +1,9 @@
 {
-  "event_name": "schedule",
-  "head_sha": "c4ac5aaef02439402249fc57b03a3addd9290620",
-  "last_success_at": "2026-12-15T07:04:24.426267+00:00",
+  "event_name": "workflow_dispatch",
+  "head_sha": "69c7e652e142fb3006a09027a31e72edfdcce246",
+  "last_success_at": "2026-12-23T14:28:45.113854+00:00",
   "run_attempt": "1",
-  "run_id": "49484516006",
+  "run_id": "51356041601",
   "status": "success",
   "version": 1,
   "workflow": "Backfill NWS Surf Zone history"
