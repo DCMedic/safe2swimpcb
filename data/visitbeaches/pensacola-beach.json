@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-22T20:00:30.361688+00:00",
+  "checked_at": "2026-12-23T01:40:30.988820+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Pensacola Beach"
@@ -26,8 +26,8 @@
   ],
   "observations": [
     {
-      "report_id": "78943",
-      "created_at": "2026-12-22T14:50:21+00:00",
+      "report_id": "78961",
+      "created_at": "2026-12-22T23:07:06+00:00",
       "latitude": 30.330943,
       "longitude": -87.142206,
       "ambassador": {
@@ -40,12 +40,12 @@
         "wind": [
           {
             "parameter": "Wind Direction",
-            "value": "ENE",
+            "value": "ESE",
             "unit": ""
           },
           {
             "parameter": "Wind Speed",
-            "value": "9.22",
+            "value": "17.27",
             "unit": "Mph"
           }
         ],
@@ -57,17 +57,17 @@
           },
           {
             "parameter": "Surf Height",
-            "value": "2-4 feet (0.6-1.2 m)",
+            "value": "> 4 feet (> 1.2 m)",
             "unit": null
           },
           {
             "parameter": "Surf Type",
-            "value": "Ground Swell",
+            "value": "Heavy Surf",
             "unit": null
           },
           {
             "parameter": "Surf Intensity",
-            "value": "Moderate",
+            "value": "Rough",
             "unit": null
           }
         ],
@@ -135,7 +135,7 @@
           "unit": "",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "ENE",
+          "value": "ESE",
           "selected_values": []
         },
         {
@@ -145,7 +145,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "9.22",
+          "value": "17.27",
           "selected_values": []
         },
         {
@@ -155,7 +155,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "59.25",
+          "value": "65.59",
           "selected_values": []
         },
         {
@@ -165,7 +165,7 @@
           "unit": null,
           "category": "Weather",
           "category_slug": "weather",
-          "value": "Clouds",
+          "value": "Rain",
           "selected_values": []
         },
         {
@@ -195,9 +195,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "16",
-              "name": "2-4 feet (0.6-1.2 m)",
-              "value": "2-4",
+              "id": "17",
+              "name": "> 4 feet (> 1.2 m)",
+              "value": "> 4",
               "description": null
             }
           ]
@@ -212,10 +212,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "12",
-              "name": "Ground Swell",
-              "value": "ground-swell",
-              "description": "Waves traveling from far distances, no longer influenced by winds."
+              "id": "13",
+              "name": "Heavy Surf",
+              "value": "heavy-suf",
+              "description": "Powerful breaking waves."
             }
           ]
         },
@@ -229,9 +229,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "7",
-              "name": "Moderate",
-              "value": "moderate",
+              "id": "8",
+              "name": "Rough",
+              "value": "rough",
               "description": null
             }
           ]
@@ -371,7 +371,7 @@
       "beach_location": "Pensacola, FL",
       "beach_latitude": 30.330943,
       "beach_longitude": -87.142206,
-      "age_hours": 5.169,
+      "age_hours": 2.557,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -721,7 +721,7 @@
       "beach_location": "Pensacola, FL",
       "beach_latitude": 30.330943,
       "beach_longitude": -87.142206,
-      "age_hours": 29.312,
+      "age_hours": 34.979,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1071,7 +1071,7 @@
       "beach_location": "Pensacola, FL",
       "beach_latitude": 30.330943,
       "beach_longitude": -87.142206,
-      "age_hours": 44.934,
+      "age_hours": 50.601,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -1083,10 +1083,10 @@
   "fresh_distinct_flags": [
     "Red"
   ],
-  "newest_report_at": "2026-12-22T14:50:21+00:00",
+  "newest_report_at": "2026-12-22T23:07:06+00:00",
   "newest_flag_report": {
-    "report_id": "78943",
-    "created_at": "2026-12-22T14:50:21+00:00",
+    "report_id": "78961",
+    "created_at": "2026-12-22T23:07:06+00:00",
     "latitude": 30.330943,
     "longitude": -87.142206,
     "ambassador": {
@@ -1099,12 +1099,12 @@
       "wind": [
         {
           "parameter": "Wind Direction",
-          "value": "ENE",
+          "value": "ESE",
           "unit": ""
         },
         {
           "parameter": "Wind Speed",
-          "value": "9.22",
+          "value": "17.27",
           "unit": "Mph"
         }
       ],
@@ -1116,17 +1116,17 @@
         },
         {
           "parameter": "Surf Height",
-          "value": "2-4 feet (0.6-1.2 m)",
+          "value": "> 4 feet (> 1.2 m)",
           "unit": null
         },
         {
           "parameter": "Surf Type",
-          "value": "Ground Swell",
+          "value": "Heavy Surf",
           "unit": null
         },
         {
           "parameter": "Surf Intensity",
-          "value": "Moderate",
+          "value": "Rough",
           "unit": null
         }
       ],
@@ -1194,7 +1194,7 @@
         "unit": "",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "ENE",
+        "value": "ESE",
         "selected_values": []
       },
       {
@@ -1204,7 +1204,7 @@
         "unit": "Mph",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "9.22",
+        "value": "17.27",
         "selected_values": []
       },
       {
@@ -1214,7 +1214,7 @@
         "unit": "\u00b0F",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "59.25",
+        "value": "65.59",
         "selected_values": []
       },
       {
@@ -1224,7 +1224,7 @@
         "unit": null,
         "category": "Weather",
         "category_slug": "weather",
-        "value": "Clouds",
+        "value": "Rain",
         "selected_values": []
       },
       {
@@ -1254,9 +1254,9 @@
         "value": null,
         "selected_values": [
           {
-            "id": "16",
-            "name": "2-4 feet (0.6-1.2 m)",
-            "value": "2-4",
+            "id": "17",
+            "name": "> 4 feet (> 1.2 m)",
+            "value": "> 4",
             "description": null
           }
         ]
@@ -1271,10 +1271,10 @@
         "value": null,
         "selected_values": [
           {
-            "id": "12",
-            "name": "Ground Swell",
-            "value": "ground-swell",
-            "description": "Waves traveling from far distances, no longer influenced by winds."
+            "id": "13",
+            "name": "Heavy Surf",
+            "value": "heavy-suf",
+            "description": "Powerful breaking waves."
           }
         ]
       },
@@ -1288,9 +1288,9 @@
         "value": null,
         "selected_values": [
           {
-            "id": "7",
-            "name": "Moderate",
-            "value": "moderate",
+            "id": "8",
+            "name": "Rough",
+            "value": "rough",
             "description": null
           }
         ]
@@ -1430,7 +1430,7 @@
     "beach_location": "Pensacola, FL",
     "beach_latitude": 30.330943,
     "beach_longitude": -87.142206,
-    "age_hours": 5.169,
+    "age_hours": 2.557,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
@@ -1439,10 +1439,10 @@
     "state": "flag_disagreement",
     "knowthegulf_flag": "Single Red",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-22T08:50:50.620000-06:00",
+    "knowthegulf_last_verified_at": "2026-12-22T17:07:14.900000-06:00",
     "visitbeaches_flag": "Red",
     "visitbeaches_purple": false,
-    "visitbeaches_newest_report_at": "2026-12-22T14:50:21+00:00",
+    "visitbeaches_newest_report_at": "2026-12-22T23:07:06+00:00",
     "visitbeaches_fresh_observation_count": 1,
     "visitbeaches_flag_conflict": false
   },
