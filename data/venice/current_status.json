@@ -15,7 +15,7 @@
   "status": "visitbeaches_ambassador_conflict",
   "provenance_tier": "cached_official_observation",
   "last_verified_at": "2026-12-22T20:33:06+00:00",
-  "last_checked_at": "2026-12-23T11:38:32.938392-06:00",
+  "last_checked_at": "2026-12-23T12:57:10.823070-06:00",
   "source_check_status": "degraded",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -3473,7 +3473,7 @@
   "cached": true,
   "source_error": "visitbeaches_ambassador_conflict",
   "stale_reason": "Live source verification failed; retaining the last successfully verified official observation only until its existing freshness window expires.",
-  "cache_age_hours": 21.09,
+  "cache_age_hours": 22.4,
   "fallback_trigger": "missing-flag",
   "guarded_current_output": true
 }
