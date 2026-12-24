@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-24T10:51:30.815497+00:00",
+  "checked_at": "2026-12-24T19:39:33.894366+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Fort Myers Beach",
@@ -436,8 +436,8 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4536438,
       "beach_longitude": -81.9570615,
-      "age_hours": 21.547,
-      "fresh": true,
+      "age_hours": 30.348,
+      "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
     {
@@ -871,7 +871,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4237626,
       "beach_longitude": -81.9078,
-      "age_hours": 92.967,
+      "age_hours": 101.768,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1255,7 +1255,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4237626,
       "beach_longitude": -81.9078,
-      "age_hours": 117.557,
+      "age_hours": 126.358,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1676,7 +1676,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.464853,
       "beach_longitude": -81.968058,
-      "age_hours": 141.972,
+      "age_hours": 150.773,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2111,7 +2111,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4237626,
       "beach_longitude": -81.9078,
-      "age_hours": 189.88,
+      "age_hours": 198.681,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2461,7 +2461,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4536438,
       "beach_longitude": -81.9570615,
-      "age_hours": 957.704,
+      "age_hours": 966.505,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2845,7 +2845,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.4536438,
       "beach_longitude": -81.9570615,
-      "age_hours": 1293.458,
+      "age_hours": 1302.259,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3250,7 +3250,7 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.464853,
       "beach_longitude": -81.968058,
-      "age_hours": 8106.65,
+      "age_hours": 8115.451,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3649,18 +3649,16 @@
       "beach_location": "Fort Myers Beach, FL",
       "beach_latitude": 26.464853,
       "beach_longitude": -81.968058,
-      "age_hours": 8870.991,
+      "age_hours": 8879.792,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
   ],
-  "fresh_observation_count": 1,
-  "flag": "Yellow",
+  "fresh_observation_count": 0,
+  "flag": null,
   "purple": false,
   "flag_conflict": false,
-  "fresh_distinct_flags": [
-    "Yellow"
-  ],
+  "fresh_distinct_flags": [],
   "newest_report_at": "2026-12-23T13:18:42+00:00",
   "newest_flag_report": {
     "report_id": "78964",
@@ -4042,20 +4040,20 @@
     "beach_location": "Fort Myers Beach, FL",
     "beach_latitude": 26.4536438,
     "beach_longitude": -81.9570615,
-    "age_hours": 21.547,
-    "fresh": true,
+    "age_hours": 30.348,
+    "fresh": false,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
-    "state": "flag_disagreement",
+    "state": "no_fresh_visitbeaches_flag",
     "knowthegulf_flag": "Green",
     "knowthegulf_purple": false,
     "knowthegulf_last_verified_at": "2026-12-20T13:53:28+00:00",
-    "visitbeaches_flag": "Yellow",
+    "visitbeaches_flag": null,
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-23T13:18:42+00:00",
-    "visitbeaches_fresh_observation_count": 1,
+    "visitbeaches_fresh_observation_count": 0,
     "visitbeaches_flag_conflict": false
   },
   "shadow_mode": true,

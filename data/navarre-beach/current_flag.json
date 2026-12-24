@@ -25,12 +25,12 @@
     "source_url": "https://visitbeaches.org/map",
     "source_data_url": "https://api.visitbeaches.org/graphql",
     "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-    "state": "primary_only",
-    "reason": "No fresh explicit VisitBeaches Ambassador flag is available",
-    "flag": null,
+    "state": "source_disagreement",
+    "reason": "Fresh primary source and fresh VisitBeaches Ambassador flag disagree",
+    "flag": "Red",
     "purple": false,
-    "report_at": "2026-12-22T13:14:59+00:00",
-    "fresh_observation_count": 0,
+    "report_at": "2026-12-24T17:49:42+00:00",
+    "fresh_observation_count": 1,
     "matched_beaches": [
       {
         "id": "95",
@@ -39,9 +39,11 @@
       }
     ],
     "flag_conflict": false,
-    "fresh_distinct_flags": [],
-    "checked_at": "2026-12-24T10:51:17.926477+00:00",
+    "fresh_distinct_flags": [
+      "Red"
+    ],
+    "checked_at": "2026-12-24T19:39:20.685910+00:00",
     "publication_action": "corroboration_only"
   },
-  "multi_source_confidence": "primary_only"
+  "multi_source_confidence": "source_disagreement"
 }
