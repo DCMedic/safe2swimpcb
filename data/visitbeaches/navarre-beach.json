@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-25T01:41:32.499336+00:00",
+  "checked_at": "2026-12-25T11:00:23.162109+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Navarre Beach"
@@ -371,7 +371,7 @@
       "beach_location": "Navarre Beach, FL",
       "beach_latitude": 30.382,
       "beach_longitude": -86.8624,
-      "age_hours": 7.864,
+      "age_hours": 17.178,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -721,7 +721,7 @@
       "beach_location": "Navarre Beach, FL",
       "beach_latitude": 30.382,
       "beach_longitude": -86.8624,
-      "age_hours": 60.443,
+      "age_hours": 69.757,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1071,7 +1071,7 @@
       "beach_location": "Navarre Beach, FL",
       "beach_latitude": 30.382,
       "beach_longitude": -86.8624,
-      "age_hours": 107.745,
+      "age_hours": 117.059,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -1430,7 +1430,7 @@
     "beach_location": "Navarre Beach, FL",
     "beach_latitude": 30.382,
     "beach_longitude": -86.8624,
-    "age_hours": 7.864,
+    "age_hours": 17.178,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
@@ -1439,7 +1439,7 @@
     "state": "flag_disagreement",
     "knowthegulf_flag": "Yellow",
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-24T19:18:47.148045-06:00",
+    "knowthegulf_last_verified_at": "2026-12-25T04:27:54.338886-06:00",
     "visitbeaches_flag": "Red",
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-24T17:49:42+00:00",
