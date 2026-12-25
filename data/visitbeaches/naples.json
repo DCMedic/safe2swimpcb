@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-25T19:26:58.105493+00:00",
+  "checked_at": "2026-12-25T23:31:56.356796+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Vanderbilt Beach",
@@ -453,7 +453,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 0.579,
+      "age_hours": 4.662,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -789,7 +789,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 5.472,
+      "age_hours": 9.555,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1159,7 +1159,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 26.919,
+      "age_hours": 31.002,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1509,7 +1509,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 27.163,
+      "age_hours": 31.246,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1859,7 +1859,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 27.422,
+      "age_hours": 31.505,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2229,7 +2229,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 48.923,
+      "age_hours": 53.006,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2613,7 +2613,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 75.4,
+      "age_hours": 79.483,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2949,7 +2949,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 148.923,
+      "age_hours": 153.006,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3305,7 +3305,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 237.549,
+      "age_hours": 241.632,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3689,7 +3689,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 315.922,
+      "age_hours": 320.005,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -4039,7 +4039,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 965.408,
+      "age_hours": 969.491,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -4389,7 +4389,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 989.544,
+      "age_hours": 993.627,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
@@ -4786,16 +4786,16 @@
     "beach_location": "Naples, FL",
     "beach_latitude": 26.207391,
     "beach_longitude": -81.816778,
-    "age_hours": 0.579,
+    "age_hours": 4.662,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
     "state": "visitbeaches_internal_conflict",
-    "knowthegulf_flag": "Red",
+    "knowthegulf_flag": null,
     "knowthegulf_purple": false,
-    "knowthegulf_last_verified_at": "2026-12-25T13:59:10+00:00",
+    "knowthegulf_last_verified_at": "2026-12-25T18:52:13+00:00",
     "visitbeaches_flag": null,
     "visitbeaches_purple": false,
     "visitbeaches_newest_report_at": "2026-12-25T18:52:13+00:00",
