@@ -113,10 +113,9 @@
     "Pensacola Beach": "Yellow"
   },
   "last_link_post_at": "2026-12-22T19:30:33.695404-06:00",
-  "last_posted_at": "2026-12-25T09:46:39.366675-06:00",
-  "lifetime_estimated_spend_usd": 5.23,
+  "last_posted_at": "2026-12-26T09:41:41.555618-06:00",
+  "lifetime_estimated_spend_usd": 5.245,
   "recent_fingerprints": [
-    "5bc11315423942c0",
     "dcdf74012771f466",
     "1595a955fee1aff9",
     "017df0d05fbb25e3",
@@ -175,9 +174,10 @@
     "308dd186eadd439e",
     "b2c1754d97002b2d",
     "9464e3870fcc5e94",
-    "3eb9be79111b81a5"
+    "3eb9be79111b81a5",
+    "13c956b0d91bdc88"
   ],
-  "sequence": 138,
+  "sequence": 139,
   "usage": {
     "2026-08": {
       "days": {
@@ -301,10 +301,11 @@
         "2026-12-20": 1,
         "2026-12-21": 1,
         "2026-12-22": 3,
-        "2026-12-25": 1
+        "2026-12-25": 1,
+        "2026-12-26": 1
       },
-      "estimated_spend_usd": 0.81,
-      "posts": 17,
+      "estimated_spend_usd": 0.825,
+      "posts": 18,
       "url_posts": 3
     }
   },
