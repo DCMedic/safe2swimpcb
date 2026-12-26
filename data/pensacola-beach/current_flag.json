@@ -3,7 +3,7 @@
   "label": "Yellow",
   "severity": 2,
   "last_verified_at": "2026-12-25T17:07:37.830000-06:00",
-  "last_checked_at": "2026-12-25T19:03:38.823388-06:00",
+  "last_checked_at": "2026-12-25T19:10:04.162001-06:00",
   "source_check_status": "verified",
   "source_name": "Escambia County / Pensacola Beach Lifeguards",
   "source_url": "https://myescambia.com/pensacola-beach",
@@ -23,7 +23,7 @@
   "official_updated_text": "2026-12-25T23:07:37.83Z",
   "provenance_tier": "primary_official_current_widget_api",
   "terminology_evidence": "Escambia BeachCondition API CurrentHazardLevel=2",
-  "terminology_verified_at": "2026-12-25T19:03:38.823388-06:00",
+  "terminology_verified_at": "2026-12-25T19:10:04.162001-06:00",
   "terminology_verified_url": "https://myescambia.com/api/BeachCondition",
   "visitbeaches_evidence": {
     "source": "Mote Marine Laboratory Beach Conditions Reporting System / VisitBeaches",
@@ -50,5 +50,10 @@
     "checked_at": "2026-12-25T23:31:44.778426+00:00",
     "publication_action": "corroboration_only"
   },
-  "multi_source_confidence": "corroborated"
+  "multi_source_confidence": "corroborated",
+  "cached_from_provenance_tier": "primary_official_current_widget_api",
+  "cached": true,
+  "cache_age_hours": 2.04,
+  "fallback_trigger": "missing-flag",
+  "guarded_current_output": true
 }
