@@ -77,68 +77,68 @@
   "research_context": {
     "measured_ndbc": {
       "pcbf1_obs_count": {
-        "rows": 2017,
-        "pct": 86.3
+        "rows": 2010,
+        "pct": 86.0
       },
       "pcbf1_wind_max_mph": {
-        "rows": 2017,
-        "pct": 86.3
+        "rows": 2010,
+        "pct": 86.0
       },
       "pcbf1_gust_max_mph": {
-        "rows": 2017,
-        "pct": 86.3
+        "rows": 2010,
+        "pct": 86.0
       },
       "pcbf1_air_temp_max_f": {
-        "rows": 1992,
-        "pct": 85.3
+        "rows": 1985,
+        "pct": 85.0
       },
       "pcbf1_air_temp_min_f": {
-        "rows": 1992,
-        "pct": 85.3
+        "rows": 1985,
+        "pct": 85.0
       },
       "pcbf1_water_temp_mean_f": {
-        "rows": 1994,
-        "pct": 85.4
+        "rows": 1987,
+        "pct": 85.1
       },
       "pcbf1_pressure_min_mb": {
-        "rows": 1995,
-        "pct": 85.4
+        "rows": 1988,
+        "pct": 85.1
       },
       "42039_obs_count": {
-        "rows": 1225,
-        "pct": 52.4
+        "rows": 1218,
+        "pct": 52.1
       },
       "ndbc42039_wave_max_ft": {
-        "rows": 1181,
-        "pct": 50.6
-      },
-      "ndbc42039_wave_mean_ft": {
-        "rows": 1181,
-        "pct": 50.6
-      },
-      "ndbc42039_dominant_period_max_s": {
-        "rows": 1176,
+        "rows": 1174,
         "pct": 50.3
       },
+      "ndbc42039_wave_mean_ft": {
+        "rows": 1174,
+        "pct": 50.3
+      },
+      "ndbc42039_dominant_period_max_s": {
+        "rows": 1168,
+        "pct": 50.0
+      },
       "ndbc42039_average_period_mean_s": {
-        "rows": 1181,
-        "pct": 50.6
+        "rows": 1174,
+        "pct": 50.3
       },
       "ndbc42039_wind_max_mph": {
-        "rows": 1225,
-        "pct": 52.4
+        "rows": 1218,
+        "pct": 52.1
       },
       "ndbc42039_gust_max_mph": {
-        "rows": 1225,
-        "pct": 52.4
+        "rows": 1218,
+        "pct": 52.1
       },
       "ndbc42039_water_temp_mean_f": {
         "rows": 715,
         "pct": 30.6
       },
       "ndbc42039_pressure_min_mb": {
-        "rows": 1225,
-        "pct": 52.4
+        "rows": 1218,
+        "pct": 52.1
       }
     },
     "retrospective_tropical_cyclone": {
