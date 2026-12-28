@@ -22,56 +22,56 @@
     {
       "key": "wave_max_ft",
       "label": "Wave height",
-      "coefficient": 1.4153717104511183,
-      "odds_ratio": 4.118016891434497
+      "coefficient": 1.4153717104511179,
+      "odds_ratio": 4.118016891434495
     },
     {
       "key": "season_cos",
       "label": "Season (cos)",
-      "coefficient": -0.5507629892409257,
-      "odds_ratio": 0.57650977177632
+      "coefficient": -0.5507629892409256,
+      "odds_ratio": 0.5765097717763201
     },
     {
       "key": "gust_max_mph",
       "label": "Max gust",
-      "coefficient": -0.5418863126640374,
-      "odds_ratio": 0.5816500430742809
+      "coefficient": -0.5418863126640373,
+      "odds_ratio": 0.581650043074281
     },
     {
       "key": "tide_range_ft",
       "label": "Tide range",
-      "coefficient": -0.42781730592240114,
-      "odds_ratio": 0.6519305077623854
+      "coefficient": -0.4278173059224015,
+      "odds_ratio": 0.651930507762385
     },
     {
       "key": "wind_max_mph",
       "label": "Max wind",
-      "coefficient": 0.4139664095908059,
-      "odds_ratio": 1.5128063102479308
+      "coefficient": 0.41396640959080605,
+      "odds_ratio": 1.512806310247931
     },
     {
       "key": "season_sin",
       "label": "Season (sin)",
-      "coefficient": -0.3885802902754084,
+      "coefficient": -0.38858029027540836,
       "odds_ratio": 0.678018781379702
     },
     {
       "key": "precip_in",
       "label": "Rain",
-      "coefficient": 0.1551678875613898,
-      "odds_ratio": 1.167854012809613
+      "coefficient": 0.15516788756138947,
+      "odds_ratio": 1.1678540128096129
     },
     {
       "key": "swell_max_ft",
       "label": "Swell height",
-      "coefficient": 0.11279633083402603,
+      "coefficient": 0.11279633083402614,
       "odds_ratio": 1.1194039216668266
     },
     {
       "key": "swell_period_s",
       "label": "Swell period",
-      "coefficient": -0.03560228196876759,
-      "odds_ratio": 0.9650240246248335
+      "coefficient": -0.035602281968767496,
+      "odds_ratio": 0.9650240246248336
     }
   ],
   "research_context": {
