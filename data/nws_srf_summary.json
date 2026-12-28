@@ -3,12 +3,12 @@
   "retrieval_endpoint": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py",
   "archive_start_requested": "2008-01-01",
   "first_product_date": "2017-06-01",
-  "last_product_date": "2026-12-23",
-  "products_parsed": 9896,
-  "daily_records": 3485,
-  "days_with_explicit_bay_flag": 2301,
-  "explicit_bay_flag_observations": 2312,
+  "last_product_date": "2026-12-28",
+  "products_parsed": 9906,
+  "daily_records": 3490,
+  "days_with_explicit_bay_flag": 2306,
+  "explicit_bay_flag_observations": 2317,
   "days_with_explicit_bay_purple": 2,
   "note": "Supplemental research source. Explicit Bay flag reports come from NWS products stating they were based on communication with area beach officials. Purple is preserved when the NWS line explicitly includes it. This dataset remains provenance-labeled and never overwrites original ALERTBAY/PCBFLAGS evidence.",
-  "updated_at_utc": "2026-12-23T14:28:33.853412+00:00"
+  "updated_at_utc": "2026-12-28T20:19:49.342859+00:00"
 }
