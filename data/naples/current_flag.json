@@ -14,8 +14,8 @@
   "severity": 2,
   "status": "explicit_flag_verified",
   "provenance_tier": "primary_visitbeaches_ambassador",
-  "last_verified_at": "2026-12-30T16:13:28+00:00",
-  "last_checked_at": "2026-12-30T18:36:17.239332+00:00",
+  "last_verified_at": "2026-12-30T18:57:41+00:00",
+  "last_checked_at": "2026-12-30T20:15:47.732289+00:00",
   "source_check_status": "verified",
   "source_name": "Mote Beach Conditions Reporting System / VisitBeaches",
   "source_url": "https://visitbeaches.org/map",
@@ -93,8 +93,8 @@
   ],
   "visitbeaches_observations": [
     {
-      "report_id": "79240",
-      "created_at": "2026-12-30T16:13:28+00:00",
+      "report_id": "79246",
+      "created_at": "2026-12-30T18:57:41+00:00",
       "latitude": 26.207391,
       "longitude": -81.816778,
       "ambassador": {
@@ -119,12 +119,12 @@
         "surf": [
           {
             "parameter": "Rip Currents",
-            "value": "None",
+            "value": "Present",
             "unit": null
           },
           {
             "parameter": "Surf Height",
-            "value": "1-2 feet (0.3-0.6 m)",
+            "value": "2-4 feet (0.6-1.2 m)",
             "unit": null
           },
           {
@@ -141,7 +141,7 @@
         "water_color": "Dark",
         "respiratory_irritation": "None",
         "dead_fish": "None",
-        "crowd": "Few"
+        "crowd": "None"
       },
       "parameters": [
         {
@@ -218,7 +218,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "53.6",
+          "value": "58.87",
           "selected_values": []
         },
         {
@@ -241,9 +241,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "19",
-              "name": "None",
-              "value": "none",
+              "id": "18",
+              "name": "Present",
+              "value": "present",
               "description": null
             }
           ]
@@ -258,9 +258,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "15",
-              "name": "1-2 feet (0.3-0.6 m)",
-              "value": "1-2",
+              "id": "16",
+              "name": "2-4 feet (0.6-1.2 m)",
+              "value": "2-4",
               "description": null
             }
           ]
@@ -411,10 +411,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "59",
-              "name": "Few",
-              "value": "few",
-              "description": "Beachgoers are easily spaced 6 ft or more apart."
+              "id": "58",
+              "name": "None",
+              "value": "none",
+              "description": "Sporadic beachgoers."
             }
           ]
         }
@@ -424,7 +424,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 2.379,
+      "age_hours": 1.301,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -760,7 +760,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 2.388,
+      "age_hours": 4.046,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1110,7 +1110,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 26.102,
+      "age_hours": 27.761,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1460,7 +1460,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 26.712,
+      "age_hours": 28.37,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1796,7 +1796,7 @@
       "beach_location": "North Naples, FL",
       "beach_latitude": 26.253502,
       "beach_longitude": -81.823303,
-      "age_hours": 49.754,
+      "age_hours": 51.412,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2132,7 +2132,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 95.856,
+      "age_hours": 97.514,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2519,7 +2519,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.207391,
       "beach_longitude": -81.816778,
-      "age_hours": 119.734,
+      "age_hours": 121.392,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2869,7 +2869,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 146.317,
+      "age_hours": 147.976,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3205,7 +3205,7 @@
       "beach_location": "Bonita Springs, FL",
       "beach_latitude": 26.301713,
       "beach_longitude": -81.834758,
-      "age_hours": 268.078,
+      "age_hours": 269.736,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3589,7 +3589,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 435.076,
+      "age_hours": 436.735,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3939,7 +3939,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 1084.562,
+      "age_hours": 1086.221,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -4289,7 +4289,7 @@
       "beach_location": "Naples, FL",
       "beach_latitude": 26.131679,
       "beach_longitude": -81.806322,
-      "age_hours": 1108.699,
+      "age_hours": 1110.357,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
