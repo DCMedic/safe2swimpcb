@@ -1,144 +1,144 @@
 {
   "status": "ok",
-  "n_training": 2341,
-  "positive_days": 812,
+  "n_training": 2342,
+  "positive_days": 813,
   "validation": {
     "method": "5-split expanding-window time-series validation",
-    "roc_auc": 0.9051675471140066,
-    "brier": 0.11605136436422668,
+    "roc_auc": 0.9046848905068398,
+    "brier": 0.11631871428783584,
     "status": "exploratory"
   },
   "baselines": {
-    "monthly_auc": 0.5402685824074063,
-    "persistence_auc": 0.8021863105598518
+    "monthly_auc": 0.539507726445366,
+    "persistence_auc": 0.8023458463905725
   },
   "associations": [
     {
       "key": "wave_period_s",
       "label": "Wave period",
-      "coefficient": 1.7665013292853793,
-      "odds_ratio": 5.850349068457455
+      "coefficient": 1.7638075108064584,
+      "odds_ratio": 5.83461049797216
     },
     {
       "key": "wave_max_ft",
       "label": "Wave height",
-      "coefficient": 1.4010534226430342,
-      "odds_ratio": 4.059474057128276
+      "coefficient": 1.3942756361814623,
+      "odds_ratio": 4.032052841369029
     },
     {
       "key": "season_cos",
       "label": "Season (cos)",
-      "coefficient": -0.552934322690213,
-      "odds_ratio": 0.5752593348740422
+      "coefficient": -0.5539914471081737,
+      "odds_ratio": 0.5746515355008682
     },
     {
       "key": "gust_max_mph",
       "label": "Max gust",
-      "coefficient": -0.5335191675935586,
-      "odds_ratio": 0.5865372106729172
-    },
-    {
-      "key": "tide_range_ft",
-      "label": "Tide range",
-      "coefficient": -0.40988942834925357,
-      "odds_ratio": 0.6637236350970686
+      "coefficient": -0.5294468222279769,
+      "odds_ratio": 0.5889306629389144
     },
     {
       "key": "wind_max_mph",
       "label": "Max wind",
-      "coefficient": 0.4081163318269606,
-      "odds_ratio": 1.5039821119805437
+      "coefficient": 0.40511952143896696,
+      "odds_ratio": 1.4994817095584958
+    },
+    {
+      "key": "tide_range_ft",
+      "label": "Tide range",
+      "coefficient": -0.40114488075576393,
+      "odds_ratio": 0.6695530486587772
     },
     {
       "key": "season_sin",
       "label": "Season (sin)",
-      "coefficient": -0.39090181906929955,
-      "odds_ratio": 0.6764465669326047
+      "coefficient": -0.39204130052221436,
+      "odds_ratio": 0.6756762076041346
     },
     {
       "key": "precip_in",
       "label": "Rain",
-      "coefficient": 0.15326700392811826,
-      "odds_ratio": 1.1656361668319957
+      "coefficient": 0.1523754449006455,
+      "odds_ratio": 1.164597396516042
     },
     {
       "key": "swell_max_ft",
       "label": "Swell height",
-      "coefficient": 0.1285590703916109,
-      "odds_ratio": 1.1371885934828045
+      "coefficient": 0.13576623039523072,
+      "odds_ratio": 1.1454140992937083
     },
     {
       "key": "swell_period_s",
       "label": "Swell period",
-      "coefficient": -0.03610703788258976,
-      "odds_ratio": 0.9645370459544448
+      "coefficient": -0.03617789108348669,
+      "odds_ratio": 0.964468707838371
     }
   ],
   "research_context": {
     "measured_ndbc": {
       "pcbf1_obs_count": {
-        "rows": 2015,
+        "rows": 2016,
         "pct": 86.1
       },
       "pcbf1_wind_max_mph": {
-        "rows": 2015,
+        "rows": 2016,
         "pct": 86.1
       },
       "pcbf1_gust_max_mph": {
-        "rows": 2015,
+        "rows": 2016,
         "pct": 86.1
       },
       "pcbf1_air_temp_max_f": {
-        "rows": 1990,
+        "rows": 1991,
         "pct": 85.0
       },
       "pcbf1_air_temp_min_f": {
-        "rows": 1990,
+        "rows": 1991,
         "pct": 85.0
       },
       "pcbf1_water_temp_mean_f": {
-        "rows": 1992,
-        "pct": 85.1
-      },
-      "pcbf1_pressure_min_mb": {
         "rows": 1993,
         "pct": 85.1
       },
+      "pcbf1_pressure_min_mb": {
+        "rows": 1994,
+        "pct": 85.1
+      },
       "42039_obs_count": {
-        "rows": 1223,
-        "pct": 52.2
+        "rows": 1224,
+        "pct": 52.3
       },
       "ndbc42039_wave_max_ft": {
-        "rows": 1179,
+        "rows": 1180,
         "pct": 50.4
       },
       "ndbc42039_wave_mean_ft": {
-        "rows": 1179,
+        "rows": 1180,
         "pct": 50.4
       },
       "ndbc42039_dominant_period_max_s": {
-        "rows": 1173,
+        "rows": 1174,
         "pct": 50.1
       },
       "ndbc42039_average_period_mean_s": {
-        "rows": 1179,
+        "rows": 1180,
         "pct": 50.4
       },
       "ndbc42039_wind_max_mph": {
-        "rows": 1223,
-        "pct": 52.2
+        "rows": 1224,
+        "pct": 52.3
       },
       "ndbc42039_gust_max_mph": {
-        "rows": 1223,
-        "pct": 52.2
+        "rows": 1224,
+        "pct": 52.3
       },
       "ndbc42039_water_temp_mean_f": {
         "rows": 715,
         "pct": 30.5
       },
       "ndbc42039_pressure_min_mb": {
-        "rows": 1223,
-        "pct": 52.2
+        "rows": 1224,
+        "pct": 52.3
       }
     },
     "retrospective_tropical_cyclone": {
