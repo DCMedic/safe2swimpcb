@@ -1,10 +1,10 @@
 {
   "exit_code": 0,
   "forced_slot": null,
-  "last_evaluated_at": "2026-12-31T03:38:58.949712-06:00",
+  "last_evaluated_at": "2026-12-31T09:01:58.612492-06:00",
   "last_failure_at": "2026-08-24T15:51:30.151854-05:00",
   "last_outcome": "no_post",
-  "last_outcome_detail": "no scheduled slot or verified flag change",
+  "last_outcome_detail": "duplicate fingerprint",
   "last_published_at": "2026-12-30T09:59:31.829061-06:00",
   "publish_requested": true,
   "version": 1
