@@ -3,7 +3,7 @@
   "source_url": "https://visitbeaches.org/map",
   "source_data_url": "https://api.visitbeaches.org/graphql",
   "source_class": "Beach Ambassador Reports only; Community Reports excluded",
-  "checked_at": "2026-12-31T20:40:30.353497+00:00",
+  "checked_at": "2027-01-01T02:04:12.150456+00:00",
   "freshness_hours": 24,
   "aliases": [
     "Venice Beach",
@@ -58,15 +58,15 @@
   ],
   "observations": [
     {
-      "report_id": "79292",
-      "created_at": "2026-12-31T19:46:02+00:00",
+      "report_id": "79295",
+      "created_at": "2026-12-31T20:44:23+00:00",
       "latitude": 27.1136,
       "longitude": -82.469,
       "ambassador": {
         "id": "1",
         "name": "Sarasota County"
       },
-      "flag": "Yellow",
+      "flag": "Red",
       "purple": false,
       "normalized_conditions": {
         "wind": [
@@ -77,7 +77,7 @@
           },
           {
             "parameter": "Wind Speed",
-            "value": "13.8",
+            "value": "10.36",
             "unit": "Mph"
           }
         ],
@@ -89,7 +89,7 @@
           },
           {
             "parameter": "Surf Height",
-            "value": "1-2 feet (0.3-0.6 m)",
+            "value": "2-4 feet (0.6-1.2 m)",
             "unit": null
           },
           {
@@ -123,10 +123,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "3",
-              "name": "Yellow",
-              "value": "yellow",
-              "description": "Medium Hazard; moderate surf and/or currents."
+              "id": "2",
+              "name": "Red",
+              "value": "red",
+              "description": "High Hazard; high surf, and/or strong currents."
             }
           ]
         },
@@ -177,7 +177,7 @@
           "unit": "Mph",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "13.8",
+          "value": "10.36",
           "selected_values": []
         },
         {
@@ -187,7 +187,7 @@
           "unit": "\u00b0F",
           "category": "Weather",
           "category_slug": "weather",
-          "value": "66.9",
+          "value": "66.11",
           "selected_values": []
         },
         {
@@ -227,9 +227,9 @@
           "value": null,
           "selected_values": [
             {
-              "id": "15",
-              "name": "1-2 feet (0.3-0.6 m)",
-              "value": "1-2",
+              "id": "16",
+              "name": "2-4 feet (0.6-1.2 m)",
+              "value": "2-4",
               "description": null
             }
           ]
@@ -296,40 +296,6 @@
           "selected_values": []
         },
         {
-          "parameter_id": "17",
-          "parameter": "Drift Algae Location",
-          "prompt": null,
-          "unit": null,
-          "category": "Drift Algae",
-          "category_slug": "drift-algae",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "32",
-              "name": "Beach & Water",
-              "value": "beach-and-water",
-              "description": null
-            }
-          ]
-        },
-        {
-          "parameter_id": "16",
-          "parameter": "Drift Algae Type",
-          "prompt": null,
-          "unit": null,
-          "category": "Drift Algae",
-          "category_slug": "drift-algae",
-          "value": null,
-          "selected_values": [
-            {
-              "id": "28",
-              "name": "Brown Macroalgae",
-              "value": "brown-macroalgea",
-              "description": null
-            }
-          ]
-        },
-        {
           "parameter_id": "15",
           "parameter": "Drift Algae",
           "prompt": null,
@@ -339,10 +305,10 @@
           "value": null,
           "selected_values": [
             {
-              "id": "24",
-              "name": "Some",
-              "value": "some",
-              "description": "Clumps of drift algae."
+              "id": "23",
+              "name": "None",
+              "value": "none",
+              "description": "No drift algae in sight."
             }
           ]
         },
@@ -437,7 +403,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 0.908,
+      "age_hours": 5.33,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -787,7 +753,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 0.922,
+      "age_hours": 6.317,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1137,7 +1103,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 1.152,
+      "age_hours": 6.547,
       "fresh": true,
       "source_class": "Beach Ambassador Report"
     },
@@ -1538,7 +1504,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 24.385,
+      "age_hours": 29.779,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -1922,7 +1888,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 26.556,
+      "age_hours": 31.951,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2306,7 +2272,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 26.571,
+      "age_hours": 31.966,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -2656,7 +2622,7 @@
       "beach_location": "Venice, FL",
       "beach_latitude": 27.099903,
       "beach_longitude": -82.460239,
-      "age_hours": 48.013,
+      "age_hours": 53.408,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3040,7 +3006,7 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.124129,
       "beach_longitude": -82.47093,
-      "age_hours": 53.105,
+      "age_hours": 58.5,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     },
@@ -3424,29 +3390,30 @@
       "beach_location": "Nokomis, FL",
       "beach_latitude": 27.1136,
       "beach_longitude": -82.469,
-      "age_hours": 53.113,
+      "age_hours": 58.508,
       "fresh": false,
       "source_class": "Beach Ambassador Report"
     }
   ],
   "fresh_observation_count": 3,
-  "flag": "Yellow",
+  "flag": null,
   "purple": false,
-  "flag_conflict": false,
+  "flag_conflict": true,
   "fresh_distinct_flags": [
+    "Red",
     "Yellow"
   ],
-  "newest_report_at": "2026-12-31T19:46:02+00:00",
+  "newest_report_at": "2026-12-31T20:44:23+00:00",
   "newest_flag_report": {
-    "report_id": "79292",
-    "created_at": "2026-12-31T19:46:02+00:00",
+    "report_id": "79295",
+    "created_at": "2026-12-31T20:44:23+00:00",
     "latitude": 27.1136,
     "longitude": -82.469,
     "ambassador": {
       "id": "1",
       "name": "Sarasota County"
     },
-    "flag": "Yellow",
+    "flag": "Red",
     "purple": false,
     "normalized_conditions": {
       "wind": [
@@ -3457,7 +3424,7 @@
         },
         {
           "parameter": "Wind Speed",
-          "value": "13.8",
+          "value": "10.36",
           "unit": "Mph"
         }
       ],
@@ -3469,7 +3436,7 @@
         },
         {
           "parameter": "Surf Height",
-          "value": "1-2 feet (0.3-0.6 m)",
+          "value": "2-4 feet (0.6-1.2 m)",
           "unit": null
         },
         {
@@ -3503,10 +3470,10 @@
         "value": null,
         "selected_values": [
           {
-            "id": "3",
-            "name": "Yellow",
-            "value": "yellow",
-            "description": "Medium Hazard; moderate surf and/or currents."
+            "id": "2",
+            "name": "Red",
+            "value": "red",
+            "description": "High Hazard; high surf, and/or strong currents."
           }
         ]
       },
@@ -3557,7 +3524,7 @@
         "unit": "Mph",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "13.8",
+        "value": "10.36",
         "selected_values": []
       },
       {
@@ -3567,7 +3534,7 @@
         "unit": "\u00b0F",
         "category": "Weather",
         "category_slug": "weather",
-        "value": "66.9",
+        "value": "66.11",
         "selected_values": []
       },
       {
@@ -3607,9 +3574,9 @@
         "value": null,
         "selected_values": [
           {
-            "id": "15",
-            "name": "1-2 feet (0.3-0.6 m)",
-            "value": "1-2",
+            "id": "16",
+            "name": "2-4 feet (0.6-1.2 m)",
+            "value": "2-4",
             "description": null
           }
         ]
@@ -3676,40 +3643,6 @@
         "selected_values": []
       },
       {
-        "parameter_id": "17",
-        "parameter": "Drift Algae Location",
-        "prompt": null,
-        "unit": null,
-        "category": "Drift Algae",
-        "category_slug": "drift-algae",
-        "value": null,
-        "selected_values": [
-          {
-            "id": "32",
-            "name": "Beach & Water",
-            "value": "beach-and-water",
-            "description": null
-          }
-        ]
-      },
-      {
-        "parameter_id": "16",
-        "parameter": "Drift Algae Type",
-        "prompt": null,
-        "unit": null,
-        "category": "Drift Algae",
-        "category_slug": "drift-algae",
-        "value": null,
-        "selected_values": [
-          {
-            "id": "28",
-            "name": "Brown Macroalgae",
-            "value": "brown-macroalgea",
-            "description": null
-          }
-        ]
-      },
-      {
         "parameter_id": "15",
         "parameter": "Drift Algae",
         "prompt": null,
@@ -3719,10 +3652,10 @@
         "value": null,
         "selected_values": [
           {
-            "id": "24",
-            "name": "Some",
-            "value": "some",
-            "description": "Clumps of drift algae."
+            "id": "23",
+            "name": "None",
+            "value": "none",
+            "description": "No drift algae in sight."
           }
         ]
       },
@@ -3817,21 +3750,21 @@
     "beach_location": "Nokomis, FL",
     "beach_latitude": 27.1136,
     "beach_longitude": -82.469,
-    "age_hours": 0.908,
+    "age_hours": 5.33,
     "fresh": true,
     "source_class": "Beach Ambassador Report"
   },
   "selection_rule": "A regional flag is emitted only when all fresh Ambassador observations with explicit flags agree. Conflicting fresh flags remain separate observations and no regional flag is emitted.",
   "knowthegulf_comparison": {
-    "state": "agree",
+    "state": "visitbeaches_internal_conflict",
     "knowthegulf_flag": "Yellow",
     "knowthegulf_purple": false,
     "knowthegulf_last_verified_at": "2026-12-31T19:46:02+00:00",
-    "visitbeaches_flag": "Yellow",
+    "visitbeaches_flag": null,
     "visitbeaches_purple": false,
-    "visitbeaches_newest_report_at": "2026-12-31T19:46:02+00:00",
+    "visitbeaches_newest_report_at": "2026-12-31T20:44:23+00:00",
     "visitbeaches_fresh_observation_count": 3,
-    "visitbeaches_flag_conflict": false
+    "visitbeaches_flag_conflict": true
   },
   "shadow_mode": true,
   "publication_effect": "none",
